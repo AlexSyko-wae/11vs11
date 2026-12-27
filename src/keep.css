@@ -1,0 +1,88 @@
+@layer components {
+  .keep-toolbar { margin-bottom: 1rem; }
+  .keep-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; align-items: start; }
+  .keep-grid .panel { min-width: 0; }
+  .keep-grid .stack { gap: 1rem; }
+  .keep-rules { margin: .4rem 0; }
+  .keep-rules label { font-size: .94rem; cursor: pointer; }
+  .keep-rules input { width: 18px; height: 18px; flex-shrink: 0; }
+  .keep-game {
+    background: #101d16;
+    color: white;
+    padding: clamp(.8rem, 1.4vw, 1.35rem);
+    border-radius: 18px;
+    display: grid;
+    gap: .8rem;
+    min-width: 0;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+  .keep-game h1 { font-size: clamp(1.9rem, 2.8vw, 3rem); }
+  .keep-meta { font-size: .95rem; color: #c7dacf; }
+  .keep-turn { padding: .85rem; background: #203c2e; border-radius: 12px; }
+  .keep-turn strong { color: #a7dfbc; text-transform: uppercase; letter-spacing: .04em; }
+  .keep-turn h2 { font-size: 1.85rem; margin-top: .3rem; }
+  .keep-card {
+    padding: 1.15rem .8rem;
+    background: #1b2a21;
+    border-radius: 14px;
+    display: grid;
+    justify-items: center;
+    gap: .5rem;
+    animation: pop-in .38s ease-out;
+  }
+  .keep-card .auction-portrait, .keep-card .auction-portrait-placeholder { width: clamp(124px, 11vw, 178px); }
+  .keep-card .auction-portrait img, .keep-card .auction-portrait-placeholder { border-radius: 14px; }
+  .keep-card h2 { font-size: clamp(2rem, 2.8vw, 3.2rem); }
+  .keep-card p { color: #f3d891; font-size: 1.1rem; }
+  .keep-card span { color: #e0eee2; }
+  .keep-card strong { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; }
+  .keep-game .keep-last { color: #fff; font-weight: 700; }
+  .keep-comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .keep-comparison .keep-card { min-width: 0; padding: .85rem .45rem; }
+  .keep-comparison .keep-card:first-child { background: #20462e; }
+  .keep-comparison .keep-card:last-child { background: #3a2824; }
+  .keep-comparison .keep-card h2 { font-size: clamp(1.4rem, 2vw, 2.1rem); }
+  .keep-comparison .keep-card .auction-portrait,
+  .keep-comparison .keep-card .auction-portrait-placeholder { width: min(100%, 120px); }
+  .keep-comparison .keep-card p { font-size: .94rem; }
+  .keep-comparison .keep-card strong { align-self: end; color: #fff; }
+  .keep-actions { display: flex; gap: .75rem; }
+  .keep-actions .button { flex: 1; font-size: 1.08rem; min-height: 72px; color: white; padding: .8rem .45rem; }
+  .keep-accept { background: #22783f; }
+  .keep-pass { background: #9e4036; }
+  .keep-actions button:hover { filter: brightness(1.13); }
+  .keep-game .panel { color: var(--ink); text-align: left; }
+  .keep-side { min-width: 0; }
+  .keep-side progress { margin: .65rem 0; }
+  .keep-team .occupied { animation: keep-sign .36s ease-out; }
+  .keep-team .pitch { height: clamp(420px, 46vh, 545px); }
+  .keep-eleven .pitch { height: clamp(490px, 49vh, 590px); }
+  .keep-slot-detail { padding: .55rem .65rem; font-weight: 650; overflow-wrap: anywhere; }
+  .keep-order { padding: 0; margin: 0; list-style: none; display: grid; gap: .3rem; max-height: 15rem; overflow: auto; }
+  .keep-order li { display: flex; align-items: center; gap: .6rem; padding: .5rem .65rem; border-radius: 8px; overflow-wrap: anywhere; }
+  .keep-order li[aria-current] { color: #174730; background: #e3efe4; }
+  .keep-order .tag { flex-shrink: 0; }
+  .keep-order span:not(.tag) { margin-left: auto; text-align: right; }
+  .keep-order small { white-space: nowrap; }
+  .keep-history p { margin-top: .3rem; }
+  .keep-history small { display: block; margin-top: .25rem; }
+  @keyframes keep-sign {
+    from { opacity: 0; scale: .9; }
+    to { opacity: 1; scale: 1; }
+  }
+}
+@layer responsive {
+  @media (max-width: 1040px) {
+    .keep-grid { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 480px) {
+    .keep-actions .button { flex-direction: column; font-size: .94rem; }
+    .keep-team .pitch { height: 420px; }
+    .keep-team .slot.occupied { min-width: 0; max-width: 23%; }
+    .keep-team .pitch-portrait { width: 27px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .keep-team .occupied, .keep-card { animation: none; }
+  }
+}

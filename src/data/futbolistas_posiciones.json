@@ -1,0 +1,5304 @@
+[
+  {
+    "id": "courtois-activo",
+    "playerId": "courtois",
+    "name": "Courtois",
+    "displayName": "Courtois",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "alisson-activo",
+    "playerId": "alisson",
+    "name": "Alisson",
+    "displayName": "Alisson",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "ederson-activo",
+    "playerId": "ederson",
+    "name": "Ederson",
+    "displayName": "Ederson",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "donnarumma-activo",
+    "playerId": "donnarumma",
+    "name": "Donnarumma",
+    "displayName": "Donnarumma",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "oblak-activo",
+    "playerId": "oblak",
+    "name": "Oblak",
+    "displayName": "Oblak",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "maignan-activo",
+    "playerId": "maignan",
+    "name": "Maignan",
+    "displayName": "Maignan",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "unai-simon-activo",
+    "playerId": "unai-simon",
+    "name": "Unai Simón",
+    "displayName": "Unai Simón",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "diogo-costa-activo",
+    "playerId": "diogo-costa",
+    "name": "Diogo Costa",
+    "displayName": "Diogo Costa",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "emiliano-martinez-activo",
+    "playerId": "emiliano-martinez",
+    "name": "Emiliano Martínez",
+    "displayName": "Emiliano Martínez",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "david-raya-activo",
+    "playerId": "david-raya",
+    "name": "David Raya",
+    "displayName": "David Raya",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "gregor-kobel-activo",
+    "playerId": "gregor-kobel",
+    "name": "Gregor Kobel",
+    "displayName": "Gregor Kobel",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "andriy-lunin-activo",
+    "playerId": "andriy-lunin",
+    "name": "Andriy Lunin",
+    "displayName": "Andriy Lunin",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "giorgi-mamardashvili-activo",
+    "playerId": "giorgi-mamardashvili",
+    "name": "Giorgi Mamardashvili",
+    "displayName": "Giorgi Mamardashvili",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "bart-verbruggen-activo",
+    "playerId": "bart-verbruggen",
+    "name": "Bart Verbruggen",
+    "displayName": "Bart Verbruggen",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "lucas-chevalier-activo",
+    "playerId": "lucas-chevalier",
+    "name": "Lucas Chevalier",
+    "displayName": "Lucas Chevalier",
+    "type": "activo",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "alexander-arnold-activo",
+    "playerId": "alexander-arnold",
+    "name": "Alexander-Arnold",
+    "displayName": "Alexander-Arnold",
+    "type": "activo",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "MCD"
+    ]
+  },
+  {
+    "id": "achraf-hakimi-activo",
+    "playerId": "achraf-hakimi",
+    "name": "Achraf Hakimi",
+    "displayName": "Achraf Hakimi",
+    "type": "activo",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LI",
+      "MD"
+    ]
+  },
+  {
+    "id": "pedro-porro-activo",
+    "playerId": "pedro-porro",
+    "name": "Pedro Porro",
+    "displayName": "Pedro Porro",
+    "type": "activo",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MD"
+    ]
+  },
+  {
+    "id": "reece-james-activo",
+    "playerId": "reece-james",
+    "name": "Reece James",
+    "displayName": "Reece James",
+    "type": "activo",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MD",
+      "DFC"
+    ]
+  },
+  {
+    "id": "jules-kounde-activo",
+    "playerId": "jules-kounde",
+    "name": "Jules Koundé",
+    "displayName": "Jules Koundé",
+    "type": "activo",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DFC"
+    ]
+  },
+  {
+    "id": "denzel-dumfries-activo",
+    "playerId": "denzel-dumfries",
+    "name": "Denzel Dumfries",
+    "displayName": "Denzel Dumfries",
+    "type": "activo",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MD"
+    ]
+  },
+  {
+    "id": "jeremie-frimpong-activo",
+    "playerId": "jeremie-frimpong",
+    "name": "Jeremie Frimpong",
+    "displayName": "Jeremie Frimpong",
+    "type": "activo",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MD",
+      "ED"
+    ]
+  },
+  {
+    "id": "tino-livramento-activo",
+    "playerId": "tino-livramento",
+    "name": "Tino Livramento",
+    "displayName": "Tino Livramento",
+    "type": "activo",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LI"
+    ]
+  },
+  {
+    "id": "malo-gusto-activo",
+    "playerId": "malo-gusto",
+    "name": "Malo Gusto",
+    "displayName": "Malo Gusto",
+    "type": "activo",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LI"
+    ]
+  },
+  {
+    "id": "theo-hernandez-activo",
+    "playerId": "theo-hernandez",
+    "name": "Theo Hernández",
+    "displayName": "Theo Hernández",
+    "type": "activo",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DFC",
+      "MI"
+    ]
+  },
+  {
+    "id": "alphonso-davies-activo",
+    "playerId": "alphonso-davies",
+    "name": "Alphonso Davies",
+    "displayName": "Alphonso Davies",
+    "type": "activo",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "MI"
+    ]
+  },
+  {
+    "id": "nuno-mendes-activo",
+    "playerId": "nuno-mendes",
+    "name": "Nuno Mendes",
+    "displayName": "Nuno Mendes",
+    "type": "activo",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI"
+    ]
+  },
+  {
+    "id": "federico-dimarco-activo",
+    "playerId": "federico-dimarco",
+    "name": "Federico Dimarco",
+    "displayName": "Federico Dimarco",
+    "type": "activo",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI",
+      "DFC"
+    ]
+  },
+  {
+    "id": "alejandro-balde-activo",
+    "playerId": "alejandro-balde",
+    "name": "Alejandro Balde",
+    "displayName": "Alejandro Balde",
+    "type": "activo",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LD"
+    ]
+  },
+  {
+    "id": "marc-cucurella-activo",
+    "playerId": "marc-cucurella",
+    "name": "Marc Cucurella",
+    "displayName": "Marc Cucurella",
+    "type": "activo",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DFC",
+      "MI"
+    ]
+  },
+  {
+    "id": "ferland-mendy-activo",
+    "playerId": "ferland-mendy",
+    "name": "Ferland Mendy",
+    "displayName": "Ferland Mendy",
+    "type": "activo",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LD"
+    ]
+  },
+  {
+    "id": "miguel-gutierrez-activo",
+    "playerId": "miguel-gutierrez",
+    "name": "Miguel Gutiérrez",
+    "displayName": "Miguel Gutiérrez",
+    "type": "activo",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI"
+    ]
+  },
+  {
+    "id": "milos-kerkez-activo",
+    "playerId": "milos-kerkez",
+    "name": "Milos Kerkez",
+    "displayName": "Milos Kerkez",
+    "type": "activo",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI"
+    ]
+  },
+  {
+    "id": "virgil-van-dijk-activo",
+    "playerId": "virgil-van-dijk",
+    "name": "Virgil van Dijk",
+    "displayName": "Virgil van Dijk",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "william-saliba-activo",
+    "playerId": "william-saliba",
+    "name": "William Saliba",
+    "displayName": "William Saliba",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "gabriel-magalhaes-activo",
+    "playerId": "gabriel-magalhaes",
+    "name": "Gabriel Magalhães",
+    "displayName": "Gabriel Magalhães",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "antonio-rudiger-activo",
+    "playerId": "antonio-rudiger",
+    "name": "Antonio Rüdiger",
+    "displayName": "Antonio Rüdiger",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "eder-militao-activo",
+    "playerId": "eder-militao",
+    "name": "Éder Militão",
+    "displayName": "Éder Militão",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LD"
+    ]
+  },
+  {
+    "id": "ronald-araujo-activo",
+    "playerId": "ronald-araujo",
+    "name": "Ronald Araújo",
+    "displayName": "Ronald Araújo",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LD"
+    ]
+  },
+  {
+    "id": "pau-cubarsi-activo",
+    "playerId": "pau-cubarsi",
+    "name": "Pau Cubarsí",
+    "displayName": "Pau Cubarsí",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "dean-huijsen-activo",
+    "playerId": "dean-huijsen",
+    "name": "Dean Huijsen",
+    "displayName": "Dean Huijsen",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "alessandro-bastoni-activo",
+    "playerId": "alessandro-bastoni",
+    "name": "Alessandro Bastoni",
+    "displayName": "Alessandro Bastoni",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LI"
+    ]
+  },
+  {
+    "id": "josko-gvardiol-activo",
+    "playerId": "josko-gvardiol",
+    "name": "Joško Gvardiol",
+    "displayName": "Joško Gvardiol",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LI"
+    ]
+  },
+  {
+    "id": "ruben-dias-activo",
+    "playerId": "ruben-dias",
+    "name": "Rúben Dias",
+    "displayName": "Rúben Dias",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "ibrahima-konate-activo",
+    "playerId": "ibrahima-konate",
+    "name": "Ibrahima Konaté",
+    "displayName": "Ibrahima Konaté",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "dayot-upamecano-activo",
+    "playerId": "dayot-upamecano",
+    "name": "Dayot Upamecano",
+    "displayName": "Dayot Upamecano",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "kim-min-jae-activo",
+    "playerId": "kim-min-jae",
+    "name": "Kim Min-jae",
+    "displayName": "Kim Min-jae",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "cristian-romero-activo",
+    "playerId": "cristian-romero",
+    "name": "Cristian Romero",
+    "displayName": "Cristian Romero",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "goncalo-inacio-activo",
+    "playerId": "goncalo-inacio",
+    "name": "Gonçalo Inácio",
+    "displayName": "Gonçalo Inácio",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "ousmane-diomande-activo",
+    "playerId": "ousmane-diomande",
+    "name": "Ousmane Diomande",
+    "displayName": "Ousmane Diomande",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "jarrad-branthwaite-activo",
+    "playerId": "jarrad-branthwaite",
+    "name": "Jarrad Branthwaite",
+    "displayName": "Jarrad Branthwaite",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "leny-yoro-activo",
+    "playerId": "leny-yoro",
+    "name": "Leny Yoro",
+    "displayName": "Leny Yoro",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "giorgio-scalvini-activo",
+    "playerId": "giorgio-scalvini",
+    "name": "Giorgio Scalvini",
+    "displayName": "Giorgio Scalvini",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD"
+    ]
+  },
+  {
+    "id": "nico-schlotterbeck-activo",
+    "playerId": "nico-schlotterbeck",
+    "name": "Nico Schlotterbeck",
+    "displayName": "Nico Schlotterbeck",
+    "type": "activo",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LI"
+    ]
+  },
+  {
+    "id": "rodri-activo",
+    "playerId": "rodri",
+    "name": "Rodri",
+    "displayName": "Rodri",
+    "type": "activo",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "DFC"
+    ]
+  },
+  {
+    "id": "aurelien-tchouameni-activo",
+    "playerId": "aurelien-tchouameni",
+    "name": "Aurélien Tchouaméni",
+    "displayName": "Aurélien Tchouaméni",
+    "type": "activo",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "DFC"
+    ]
+  },
+  {
+    "id": "declan-rice-activo",
+    "playerId": "declan-rice",
+    "name": "Declan Rice",
+    "displayName": "Declan Rice",
+    "type": "activo",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "DFC"
+    ]
+  },
+  {
+    "id": "moises-caicedo-activo",
+    "playerId": "moises-caicedo",
+    "name": "Moisés Caicedo",
+    "displayName": "Moisés Caicedo",
+    "type": "activo",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "LD"
+    ]
+  },
+  {
+    "id": "martin-zubimendi-activo",
+    "playerId": "martin-zubimendi",
+    "name": "Martín Zubimendi",
+    "displayName": "Martín Zubimendi",
+    "type": "activo",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "manuel-ugarte-activo",
+    "playerId": "manuel-ugarte",
+    "name": "Manuel Ugarte",
+    "displayName": "Manuel Ugarte",
+    "type": "activo",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "joao-neves-activo",
+    "playerId": "joao-neves",
+    "name": "João Neves",
+    "displayName": "João Neves",
+    "type": "activo",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "sandro-tonali-activo",
+    "playerId": "sandro-tonali",
+    "name": "Sandro Tonali",
+    "displayName": "Sandro Tonali",
+    "type": "activo",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "bruno-guimaraes-activo",
+    "playerId": "bruno-guimaraes",
+    "name": "Bruno Guimarães",
+    "displayName": "Bruno Guimarães",
+    "type": "activo",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "amadou-onana-activo",
+    "playerId": "amadou-onana",
+    "name": "Amadou Onana",
+    "displayName": "Amadou Onana",
+    "type": "activo",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "federico-valverde-activo",
+    "playerId": "federico-valverde",
+    "name": "Federico Valverde",
+    "displayName": "Federico Valverde",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MD",
+      "ED",
+      "MCD",
+      "LD"
+    ]
+  },
+  {
+    "id": "pedri-activo",
+    "playerId": "pedri",
+    "name": "Pedri",
+    "displayName": "Pedri",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO",
+      "MI"
+    ]
+  },
+  {
+    "id": "gavi-activo",
+    "playerId": "gavi",
+    "name": "Gavi",
+    "displayName": "Gavi",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO",
+      "EI"
+    ]
+  },
+  {
+    "id": "eduardo-camavinga-activo",
+    "playerId": "eduardo-camavinga",
+    "name": "Eduardo Camavinga",
+    "displayName": "Eduardo Camavinga",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "LI"
+    ]
+  },
+  {
+    "id": "frenkie-de-jong-activo",
+    "playerId": "frenkie-de-jong",
+    "name": "Frenkie de Jong",
+    "displayName": "Frenkie de Jong",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "DFC"
+    ]
+  },
+  {
+    "id": "nicolo-barella-activo",
+    "playerId": "nicolo-barella",
+    "name": "Nicolò Barella",
+    "displayName": "Nicolò Barella",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "vitinha-activo",
+    "playerId": "vitinha",
+    "name": "Vitinha",
+    "displayName": "Vitinha",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "enzo-fernandez-activo",
+    "playerId": "enzo-fernandez",
+    "name": "Enzo Fernández",
+    "displayName": "Enzo Fernández",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "alexis-mac-allister-activo",
+    "playerId": "alexis-mac-allister",
+    "name": "Alexis Mac Allister",
+    "displayName": "Alexis Mac Allister",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "ryan-gravenberch-activo",
+    "playerId": "ryan-gravenberch",
+    "name": "Ryan Gravenberch",
+    "displayName": "Ryan Gravenberch",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "tijjani-reijnders-activo",
+    "playerId": "tijjani-reijnders",
+    "name": "Tijjani Reijnders",
+    "displayName": "Tijjani Reijnders",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO",
+      "MCD"
+    ]
+  },
+  {
+    "id": "warren-zaire-emery-activo",
+    "playerId": "warren-zaire-emery",
+    "name": "Warren Zaïre-Emery",
+    "displayName": "Warren Zaïre-Emery",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "LD"
+    ]
+  },
+  {
+    "id": "kobbie-mainoo-activo",
+    "playerId": "kobbie-mainoo",
+    "name": "Kobbie Mainoo",
+    "displayName": "Kobbie Mainoo",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD"
+    ]
+  },
+  {
+    "id": "pablo-barrios-activo",
+    "playerId": "pablo-barrios",
+    "name": "Pablo Barrios",
+    "displayName": "Pablo Barrios",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD"
+    ]
+  },
+  {
+    "id": "fabian-ruiz-activo",
+    "playerId": "fabian-ruiz",
+    "name": "Fabián Ruiz",
+    "displayName": "Fabián Ruiz",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "bernardo-silva-activo",
+    "playerId": "bernardo-silva",
+    "name": "Bernardo Silva",
+    "displayName": "Bernardo Silva",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED",
+      "MCO"
+    ]
+  },
+  {
+    "id": "luka-modric-activo",
+    "playerId": "luka-modric",
+    "name": "Luka Modrić",
+    "displayName": "Luka Modrić",
+    "type": "activo",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO",
+      "MCD"
+    ]
+  },
+  {
+    "id": "jude-bellingham-activo",
+    "playerId": "jude-bellingham",
+    "name": "Jude Bellingham",
+    "displayName": "Jude Bellingham",
+    "type": "activo",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "MCD"
+    ]
+  },
+  {
+    "id": "florian-wirtz-activo",
+    "playerId": "florian-wirtz",
+    "name": "Florian Wirtz",
+    "displayName": "Florian Wirtz",
+    "type": "activo",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "MC"
+    ]
+  },
+  {
+    "id": "jamal-musiala-activo",
+    "playerId": "jamal-musiala",
+    "name": "Jamal Musiala",
+    "displayName": "Jamal Musiala",
+    "type": "activo",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "MC"
+    ]
+  },
+  {
+    "id": "cole-palmer-activo",
+    "playerId": "cole-palmer",
+    "name": "Cole Palmer",
+    "displayName": "Cole Palmer",
+    "type": "activo",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED"
+    ]
+  },
+  {
+    "id": "martin-degaard-activo",
+    "playerId": "martin-degaard",
+    "name": "Martin Ødegaard",
+    "displayName": "Martin Ødegaard",
+    "type": "activo",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "ED"
+    ]
+  },
+  {
+    "id": "bruno-fernandes-activo",
+    "playerId": "bruno-fernandes",
+    "name": "Bruno Fernandes",
+    "displayName": "Bruno Fernandes",
+    "type": "activo",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "SD"
+    ]
+  },
+  {
+    "id": "dani-olmo-activo",
+    "playerId": "dani-olmo",
+    "name": "Dani Olmo",
+    "displayName": "Dani Olmo",
+    "type": "activo",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "ED"
+    ]
+  },
+  {
+    "id": "arda-guler-activo",
+    "playerId": "arda-guler",
+    "name": "Arda Güler",
+    "displayName": "Arda Güler",
+    "type": "activo",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED",
+      "MC"
+    ]
+  },
+  {
+    "id": "brahim-diaz-activo",
+    "playerId": "brahim-diaz",
+    "name": "Brahim Díaz",
+    "displayName": "Brahim Díaz",
+    "type": "activo",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED",
+      "EI"
+    ]
+  },
+  {
+    "id": "xavi-simons-activo",
+    "playerId": "xavi-simons",
+    "name": "Xavi Simons",
+    "displayName": "Xavi Simons",
+    "type": "activo",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "ED"
+    ]
+  },
+  {
+    "id": "morgan-rogers-activo",
+    "playerId": "morgan-rogers",
+    "name": "Morgan Rogers",
+    "displayName": "Morgan Rogers",
+    "type": "activo",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "ED"
+    ]
+  },
+  {
+    "id": "eberechi-eze-activo",
+    "playerId": "eberechi-eze",
+    "name": "Eberechi Eze",
+    "displayName": "Eberechi Eze",
+    "type": "activo",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "MC"
+    ]
+  },
+  {
+    "id": "vinicius-junior-activo",
+    "playerId": "vinicius-junior",
+    "name": "Vinícius Júnior",
+    "displayName": "Vinícius Júnior",
+    "type": "activo",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DC",
+      "ED"
+    ]
+  },
+  {
+    "id": "kylian-mbappe-activo",
+    "playerId": "kylian-mbappe",
+    "name": "Kylian Mbappé",
+    "displayName": "Kylian Mbappé",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "ED"
+    ]
+  },
+  {
+    "id": "rafael-leao-activo",
+    "playerId": "rafael-leao",
+    "name": "Rafael Leão",
+    "displayName": "Rafael Leão",
+    "type": "activo",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DC"
+    ]
+  },
+  {
+    "id": "khvicha-kvaratskhelia-activo",
+    "playerId": "khvicha-kvaratskhelia",
+    "name": "Khvicha Kvaratskhelia",
+    "displayName": "Khvicha Kvaratskhelia",
+    "type": "activo",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED",
+      "MCO"
+    ]
+  },
+  {
+    "id": "luis-diaz-activo",
+    "playerId": "luis-diaz",
+    "name": "Luis Díaz",
+    "displayName": "Luis Díaz",
+    "type": "activo",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED",
+      "DC"
+    ]
+  },
+  {
+    "id": "nico-williams-activo",
+    "playerId": "nico-williams",
+    "name": "Nico Williams",
+    "displayName": "Nico Williams",
+    "type": "activo",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED"
+    ]
+  },
+  {
+    "id": "gabriel-martinelli-activo",
+    "playerId": "gabriel-martinelli",
+    "name": "Gabriel Martinelli",
+    "displayName": "Gabriel Martinelli",
+    "type": "activo",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DC",
+      "ED"
+    ]
+  },
+  {
+    "id": "jeremy-doku-activo",
+    "playerId": "jeremy-doku",
+    "name": "Jérémy Doku",
+    "displayName": "Jérémy Doku",
+    "type": "activo",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED"
+    ]
+  },
+  {
+    "id": "alejandro-garnacho-activo",
+    "playerId": "alejandro-garnacho",
+    "name": "Alejandro Garnacho",
+    "displayName": "Alejandro Garnacho",
+    "type": "activo",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED"
+    ]
+  },
+  {
+    "id": "bradley-barcola-activo",
+    "playerId": "bradley-barcola",
+    "name": "Bradley Barcola",
+    "displayName": "Bradley Barcola",
+    "type": "activo",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED"
+    ]
+  },
+  {
+    "id": "cody-gakpo-activo",
+    "playerId": "cody-gakpo",
+    "name": "Cody Gakpo",
+    "displayName": "Cody Gakpo",
+    "type": "activo",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DC",
+      "MCO"
+    ]
+  },
+  {
+    "id": "anthony-gordon-activo",
+    "playerId": "anthony-gordon",
+    "name": "Anthony Gordon",
+    "displayName": "Anthony Gordon",
+    "type": "activo",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED",
+      "DC"
+    ]
+  },
+  {
+    "id": "lamine-yamal-activo",
+    "playerId": "lamine-yamal",
+    "name": "Lamine Yamal",
+    "displayName": "Lamine Yamal",
+    "type": "activo",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "bukayo-saka-activo",
+    "playerId": "bukayo-saka",
+    "name": "Bukayo Saka",
+    "displayName": "Bukayo Saka",
+    "type": "activo",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "LI"
+    ]
+  },
+  {
+    "id": "mohamed-salah-activo",
+    "playerId": "mohamed-salah",
+    "name": "Mohamed Salah",
+    "displayName": "Mohamed Salah",
+    "type": "activo",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DC",
+      "SD"
+    ]
+  },
+  {
+    "id": "rodrygo-activo",
+    "playerId": "rodrygo",
+    "name": "Rodrygo",
+    "displayName": "Rodrygo",
+    "type": "activo",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "DC"
+    ]
+  },
+  {
+    "id": "raphinha-activo",
+    "playerId": "raphinha",
+    "name": "Raphinha",
+    "displayName": "Raphinha",
+    "type": "activo",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "MCO"
+    ]
+  },
+  {
+    "id": "ousmane-dembele-activo",
+    "playerId": "ousmane-dembele",
+    "name": "Ousmane Dembélé",
+    "displayName": "Ousmane Dembélé",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED",
+      "EI"
+    ]
+  },
+  {
+    "id": "michael-olise-activo",
+    "playerId": "michael-olise",
+    "name": "Michael Olise",
+    "displayName": "Michael Olise",
+    "type": "activo",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO"
+    ]
+  },
+  {
+    "id": "takefusa-kubo-activo",
+    "playerId": "takefusa-kubo",
+    "name": "Takefusa Kubo",
+    "displayName": "Takefusa Kubo",
+    "type": "activo",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO"
+    ]
+  },
+  {
+    "id": "savinho-activo",
+    "playerId": "savinho",
+    "name": "Savinho",
+    "displayName": "Savinho",
+    "type": "activo",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI"
+    ]
+  },
+  {
+    "id": "estevao-activo",
+    "playerId": "estevao",
+    "name": "Estêvão",
+    "displayName": "Estêvão",
+    "type": "activo",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO"
+    ]
+  },
+  {
+    "id": "johan-bakayoko-activo",
+    "playerId": "johan-bakayoko",
+    "name": "Johan Bakayoko",
+    "displayName": "Johan Bakayoko",
+    "type": "activo",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI"
+    ]
+  },
+  {
+    "id": "lionel-messi-activo",
+    "playerId": "lionel-messi",
+    "name": "Lionel Messi",
+    "displayName": "Lionel Messi",
+    "type": "activo",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DC",
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "erling-haaland-activo",
+    "playerId": "erling-haaland",
+    "name": "Erling Haaland",
+    "displayName": "Erling Haaland",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "harry-kane-activo",
+    "playerId": "harry-kane",
+    "name": "Harry Kane",
+    "displayName": "Harry Kane",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "alexander-isak-activo",
+    "playerId": "alexander-isak",
+    "name": "Alexander Isak",
+    "displayName": "Alexander Isak",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI"
+    ]
+  },
+  {
+    "id": "viktor-gyokeres-activo",
+    "playerId": "viktor-gyokeres",
+    "name": "Viktor Gyökeres",
+    "displayName": "Viktor Gyökeres",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI"
+    ]
+  },
+  {
+    "id": "victor-osimhen-activo",
+    "playerId": "victor-osimhen",
+    "name": "Victor Osimhen",
+    "displayName": "Victor Osimhen",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "lautaro-martinez-activo",
+    "playerId": "lautaro-martinez",
+    "name": "Lautaro Martínez",
+    "displayName": "Lautaro Martínez",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "julian-alvarez-activo",
+    "playerId": "julian-alvarez",
+    "name": "Julián Álvarez",
+    "displayName": "Julián Álvarez",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "MCO",
+      "ED"
+    ]
+  },
+  {
+    "id": "benjamin-sesko-activo",
+    "playerId": "benjamin-sesko",
+    "name": "Benjamin Šeško",
+    "displayName": "Benjamin Šeško",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "dusan-vlahovic-activo",
+    "playerId": "dusan-vlahovic",
+    "name": "Dušan Vlahović",
+    "displayName": "Dušan Vlahović",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "ollie-watkins-activo",
+    "playerId": "ollie-watkins",
+    "name": "Ollie Watkins",
+    "displayName": "Ollie Watkins",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI"
+    ]
+  },
+  {
+    "id": "jonathan-david-activo",
+    "playerId": "jonathan-david",
+    "name": "Jonathan David",
+    "displayName": "Jonathan David",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "santiago-gimenez-activo",
+    "playerId": "santiago-gimenez",
+    "name": "Santiago Giménez",
+    "displayName": "Santiago Giménez",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "endrick-activo",
+    "playerId": "endrick",
+    "name": "Endrick",
+    "displayName": "Endrick",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED"
+    ]
+  },
+  {
+    "id": "gonzalo-garcia-activo",
+    "playerId": "gonzalo-garcia",
+    "name": "Gonzalo García",
+    "displayName": "Gonzalo García",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI"
+    ]
+  },
+  {
+    "id": "hugo-ekitike-activo",
+    "playerId": "hugo-ekitike",
+    "name": "Hugo Ekitiké",
+    "displayName": "Hugo Ekitiké",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "samu-aghehowa-activo",
+    "playerId": "samu-aghehowa",
+    "name": "Samú Aghehowa",
+    "displayName": "Samú Aghehowa",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "cristiano-ronaldo-activo",
+    "playerId": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "displayName": "Cristiano Ronaldo",
+    "type": "activo",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "ED"
+    ]
+  },
+  {
+    "id": "iker-casillas-retirado",
+    "playerId": "iker-casillas",
+    "name": "Iker Casillas",
+    "displayName": "Iker Casillas",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "gianluigi-buffon-retirado",
+    "playerId": "gianluigi-buffon",
+    "name": "Gianluigi Buffon",
+    "displayName": "Gianluigi Buffon",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "petr-cech-retirado",
+    "playerId": "petr-cech",
+    "name": "Petr Čech",
+    "displayName": "Petr Čech",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "oliver-kahn-retirado",
+    "playerId": "oliver-kahn",
+    "name": "Oliver Kahn",
+    "displayName": "Oliver Kahn",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "lev-yashin-retirado",
+    "playerId": "lev-yashin",
+    "name": "Lev Yashin",
+    "displayName": "Lev Yashin",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "edwin-van-der-sar-retirado",
+    "playerId": "edwin-van-der-sar",
+    "name": "Edwin van der Sar",
+    "displayName": "Edwin van der Sar",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "dino-zoff-retirado",
+    "playerId": "dino-zoff",
+    "name": "Dino Zoff",
+    "displayName": "Dino Zoff",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "peter-schmeichel-retirado",
+    "playerId": "peter-schmeichel",
+    "name": "Peter Schmeichel",
+    "displayName": "Peter Schmeichel",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "fabien-barthez-retirado",
+    "playerId": "fabien-barthez",
+    "name": "Fabien Barthez",
+    "displayName": "Fabien Barthez",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "claudio-taffarel-retirado",
+    "playerId": "claudio-taffarel",
+    "name": "Claudio Taffarel",
+    "displayName": "Claudio Taffarel",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "jorge-campos-retirado",
+    "playerId": "jorge-campos",
+    "name": "Jorge Campos",
+    "displayName": "Jorge Campos",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DC"
+    ]
+  },
+  {
+    "id": "jose-luis-chilavert-retirado",
+    "playerId": "jose-luis-chilavert",
+    "name": "José Luis Chilavert",
+    "displayName": "José Luis Chilavert",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "victor-valdes-retirado",
+    "playerId": "victor-valdes",
+    "name": "Víctor Valdés",
+    "displayName": "Víctor Valdés",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "julio-cesar-retirado",
+    "playerId": "julio-cesar",
+    "name": "Júlio César",
+    "displayName": "Júlio César",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "gordon-banks-retirado",
+    "playerId": "gordon-banks",
+    "name": "Gordon Banks",
+    "displayName": "Gordon Banks",
+    "type": "retirado",
+    "position": "POR",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "cafu-retirado",
+    "playerId": "cafu",
+    "name": "Cafu",
+    "displayName": "Cafu",
+    "type": "retirado",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MD"
+    ]
+  },
+  {
+    "id": "javier-zanetti-retirado",
+    "playerId": "javier-zanetti",
+    "name": "Javier Zanetti",
+    "displayName": "Javier Zanetti",
+    "type": "retirado",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LI",
+      "MC",
+      "MCD"
+    ]
+  },
+  {
+    "id": "dani-alves-retirado",
+    "playerId": "dani-alves",
+    "name": "Dani Alves",
+    "displayName": "Dani Alves",
+    "type": "retirado",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MD",
+      "MC"
+    ]
+  },
+  {
+    "id": "philipp-lahm-retirado",
+    "playerId": "philipp-lahm",
+    "name": "Philipp Lahm",
+    "displayName": "Philipp Lahm",
+    "type": "retirado",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LI",
+      "MCD"
+    ]
+  },
+  {
+    "id": "carlos-alberto-retirado",
+    "playerId": "carlos-alberto",
+    "name": "Carlos Alberto",
+    "displayName": "Carlos Alberto",
+    "type": "retirado",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DFC"
+    ]
+  },
+  {
+    "id": "lilian-thuram-retirado",
+    "playerId": "lilian-thuram",
+    "name": "Lilian Thuram",
+    "displayName": "Lilian Thuram",
+    "type": "retirado",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DFC"
+    ]
+  },
+  {
+    "id": "gary-neville-retirado",
+    "playerId": "gary-neville",
+    "name": "Gary Neville",
+    "displayName": "Gary Neville",
+    "type": "retirado",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DFC"
+    ]
+  },
+  {
+    "id": "maicon-retirado",
+    "playerId": "maicon",
+    "name": "Maicon",
+    "displayName": "Maicon",
+    "type": "retirado",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MD"
+    ]
+  },
+  {
+    "id": "willy-sagnol-retirado",
+    "playerId": "willy-sagnol",
+    "name": "Willy Sagnol",
+    "displayName": "Willy Sagnol",
+    "type": "retirado",
+    "position": "LD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "roberto-carlos-retirado",
+    "playerId": "roberto-carlos",
+    "name": "Roberto Carlos",
+    "displayName": "Roberto Carlos",
+    "type": "retirado",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI"
+    ]
+  },
+  {
+    "id": "paolo-maldini-retirado",
+    "playerId": "paolo-maldini",
+    "name": "Paolo Maldini",
+    "displayName": "Paolo Maldini",
+    "type": "retirado",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DFC"
+    ]
+  },
+  {
+    "id": "marcelo-retirado",
+    "playerId": "marcelo",
+    "name": "Marcelo",
+    "displayName": "Marcelo",
+    "type": "retirado",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI"
+    ]
+  },
+  {
+    "id": "ashley-cole-retirado",
+    "playerId": "ashley-cole",
+    "name": "Ashley Cole",
+    "displayName": "Ashley Cole",
+    "type": "retirado",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "patrice-evra-retirado",
+    "playerId": "patrice-evra",
+    "name": "Patrice Evra",
+    "displayName": "Patrice Evra",
+    "type": "retirado",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI"
+    ]
+  },
+  {
+    "id": "bixente-lizarazu-retirado",
+    "playerId": "bixente-lizarazu",
+    "name": "Bixente Lizarazu",
+    "displayName": "Bixente Lizarazu",
+    "type": "retirado",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "giacinto-facchetti-retirado",
+    "playerId": "giacinto-facchetti",
+    "name": "Giacinto Facchetti",
+    "displayName": "Giacinto Facchetti",
+    "type": "retirado",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DFC"
+    ]
+  },
+  {
+    "id": "joan-capdevila-retirado",
+    "playerId": "joan-capdevila",
+    "name": "Joan Capdevila",
+    "displayName": "Joan Capdevila",
+    "type": "retirado",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "eric-abidal-retirado",
+    "playerId": "eric-abidal",
+    "name": "Éric Abidal",
+    "displayName": "Éric Abidal",
+    "type": "retirado",
+    "position": "LI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DFC"
+    ]
+  },
+  {
+    "id": "franz-beckenbauer-retirado",
+    "playerId": "franz-beckenbauer",
+    "name": "Franz Beckenbauer",
+    "displayName": "Franz Beckenbauer",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "MC"
+    ]
+  },
+  {
+    "id": "franco-baresi-retirado",
+    "playerId": "franco-baresi",
+    "name": "Franco Baresi",
+    "displayName": "Franco Baresi",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD"
+    ]
+  },
+  {
+    "id": "alessandro-nesta-retirado",
+    "playerId": "alessandro-nesta",
+    "name": "Alessandro Nesta",
+    "displayName": "Alessandro Nesta",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "fabio-cannavaro-retirado",
+    "playerId": "fabio-cannavaro",
+    "name": "Fabio Cannavaro",
+    "displayName": "Fabio Cannavaro",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "carles-puyol-retirado",
+    "playerId": "carles-puyol",
+    "name": "Carles Puyol",
+    "displayName": "Carles Puyol",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LD",
+      "LI"
+    ]
+  },
+  {
+    "id": "gerard-pique-retirado",
+    "playerId": "gerard-pique",
+    "name": "Gerard Piqué",
+    "displayName": "Gerard Piqué",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "rio-ferdinand-retirado",
+    "playerId": "rio-ferdinand",
+    "name": "Rio Ferdinand",
+    "displayName": "Rio Ferdinand",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD"
+    ]
+  },
+  {
+    "id": "nemanja-vidic-retirado",
+    "playerId": "nemanja-vidic",
+    "name": "Nemanja Vidić",
+    "displayName": "Nemanja Vidić",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "john-terry-retirado",
+    "playerId": "john-terry",
+    "name": "John Terry",
+    "displayName": "John Terry",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "jaap-stam-retirado",
+    "playerId": "jaap-stam",
+    "name": "Jaap Stam",
+    "displayName": "Jaap Stam",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LD"
+    ]
+  },
+  {
+    "id": "marcel-desailly-retirado",
+    "playerId": "marcel-desailly",
+    "name": "Marcel Desailly",
+    "displayName": "Marcel Desailly",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD"
+    ]
+  },
+  {
+    "id": "laurent-blanc-retirado",
+    "playerId": "laurent-blanc",
+    "name": "Laurent Blanc",
+    "displayName": "Laurent Blanc",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "ronald-koeman-retirado",
+    "playerId": "ronald-koeman",
+    "name": "Ronald Koeman",
+    "displayName": "Ronald Koeman",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD"
+    ]
+  },
+  {
+    "id": "fernando-hierro-retirado",
+    "playerId": "fernando-hierro",
+    "name": "Fernando Hierro",
+    "displayName": "Fernando Hierro",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD"
+    ]
+  },
+  {
+    "id": "daniel-passarella-retirado",
+    "playerId": "daniel-passarella",
+    "name": "Daniel Passarella",
+    "displayName": "Daniel Passarella",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LI"
+    ]
+  },
+  {
+    "id": "bobby-moore-retirado",
+    "playerId": "bobby-moore",
+    "name": "Bobby Moore",
+    "displayName": "Bobby Moore",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD"
+    ]
+  },
+  {
+    "id": "lucio-retirado",
+    "playerId": "lucio",
+    "name": "Lucio",
+    "displayName": "Lucio",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "walter-samuel-retirado",
+    "playerId": "walter-samuel",
+    "name": "Walter Samuel",
+    "displayName": "Walter Samuel",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "diego-godin-retirado",
+    "playerId": "diego-godin",
+    "name": "Diego Godín",
+    "displayName": "Diego Godín",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "pepe-retirado",
+    "playerId": "pepe",
+    "name": "Pepe",
+    "displayName": "Pepe",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "raphael-varane-retirado",
+    "playerId": "raphael-varane",
+    "name": "Raphaël Varane",
+    "displayName": "Raphaël Varane",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "vincent-kompany-retirado",
+    "playerId": "vincent-kompany",
+    "name": "Vincent Kompany",
+    "displayName": "Vincent Kompany",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD"
+    ]
+  },
+  {
+    "id": "jurgen-kohler-retirado",
+    "playerId": "jurgen-kohler",
+    "name": "Jürgen Kohler",
+    "displayName": "Jürgen Kohler",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "ricardo-carvalho-retirado",
+    "playerId": "ricardo-carvalho",
+    "name": "Ricardo Carvalho",
+    "displayName": "Ricardo Carvalho",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "ivan-cordoba-retirado",
+    "playerId": "ivan-cordoba",
+    "name": "Iván Córdoba",
+    "displayName": "Iván Córdoba",
+    "type": "retirado",
+    "position": "DFC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "LD"
+    ]
+  },
+  {
+    "id": "claude-makelele-retirado",
+    "playerId": "claude-makelele",
+    "name": "Claude Makélélé",
+    "displayName": "Claude Makélélé",
+    "type": "retirado",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "patrick-vieira-retirado",
+    "playerId": "patrick-vieira",
+    "name": "Patrick Vieira",
+    "displayName": "Patrick Vieira",
+    "type": "retirado",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "sergio-busquets-retirado",
+    "playerId": "sergio-busquets",
+    "name": "Sergio Busquets",
+    "displayName": "Sergio Busquets",
+    "type": "retirado",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "xabi-alonso-retirado",
+    "playerId": "xabi-alonso",
+    "name": "Xabi Alonso",
+    "displayName": "Xabi Alonso",
+    "type": "retirado",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "fernando-redondo-retirado",
+    "playerId": "fernando-redondo",
+    "name": "Fernando Redondo",
+    "displayName": "Fernando Redondo",
+    "type": "retirado",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "dunga-retirado",
+    "playerId": "dunga",
+    "name": "Dunga",
+    "displayName": "Dunga",
+    "type": "retirado",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "gennaro-gattuso-retirado",
+    "playerId": "gennaro-gattuso",
+    "name": "Gennaro Gattuso",
+    "displayName": "Gennaro Gattuso",
+    "type": "retirado",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "roy-keane-retirado",
+    "playerId": "roy-keane",
+    "name": "Roy Keane",
+    "displayName": "Roy Keane",
+    "type": "retirado",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "edgar-davids-retirado",
+    "playerId": "edgar-davids",
+    "name": "Edgar Davids",
+    "displayName": "Edgar Davids",
+    "type": "retirado",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "MI"
+    ]
+  },
+  {
+    "id": "javier-mascherano-retirado",
+    "playerId": "javier-mascherano",
+    "name": "Javier Mascherano",
+    "displayName": "Javier Mascherano",
+    "type": "retirado",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DFC"
+    ]
+  },
+  {
+    "id": "gilberto-silva-retirado",
+    "playerId": "gilberto-silva",
+    "name": "Gilberto Silva",
+    "displayName": "Gilberto Silva",
+    "type": "retirado",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DFC",
+      "MC"
+    ]
+  },
+  {
+    "id": "michael-essien-retirado",
+    "playerId": "michael-essien",
+    "name": "Michael Essien",
+    "displayName": "Michael Essien",
+    "type": "retirado",
+    "position": "MCD",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "LD"
+    ]
+  },
+  {
+    "id": "xavi-hernandez-retirado",
+    "playerId": "xavi-hernandez",
+    "name": "Xavi Hernández",
+    "displayName": "Xavi Hernández",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "andres-iniesta-retirado",
+    "playerId": "andres-iniesta",
+    "name": "Andrés Iniesta",
+    "displayName": "Andrés Iniesta",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "MCO"
+    ]
+  },
+  {
+    "id": "toni-kroos-retirado",
+    "playerId": "toni-kroos",
+    "name": "Toni Kroos",
+    "displayName": "Toni Kroos",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "andrea-pirlo-retirado",
+    "playerId": "andrea-pirlo",
+    "name": "Andrea Pirlo",
+    "displayName": "Andrea Pirlo",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "paul-scholes-retirado",
+    "playerId": "paul-scholes",
+    "name": "Paul Scholes",
+    "displayName": "Paul Scholes",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO",
+      "SD"
+    ]
+  },
+  {
+    "id": "steven-gerrard-retirado",
+    "playerId": "steven-gerrard",
+    "name": "Steven Gerrard",
+    "displayName": "Steven Gerrard",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "MCO",
+      "MD"
+    ]
+  },
+  {
+    "id": "frank-lampard-retirado",
+    "playerId": "frank-lampard",
+    "name": "Frank Lampard",
+    "displayName": "Frank Lampard",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO"
+    ]
+  },
+  {
+    "id": "clarence-seedorf-retirado",
+    "playerId": "clarence-seedorf",
+    "name": "Clarence Seedorf",
+    "displayName": "Clarence Seedorf",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO",
+      "MI"
+    ]
+  },
+  {
+    "id": "lothar-matthaus-retirado",
+    "playerId": "lothar-matthaus",
+    "name": "Lothar Matthäus",
+    "displayName": "Lothar Matthäus",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "DFC"
+    ]
+  },
+  {
+    "id": "bastian-schweinsteiger-retirado",
+    "playerId": "bastian-schweinsteiger",
+    "name": "Bastian Schweinsteiger",
+    "displayName": "Bastian Schweinsteiger",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "MI",
+      "MD"
+    ]
+  },
+  {
+    "id": "michael-ballack-retirado",
+    "playerId": "michael-ballack",
+    "name": "Michael Ballack",
+    "displayName": "Michael Ballack",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO",
+      "MCD"
+    ]
+  },
+  {
+    "id": "deco-retirado",
+    "playerId": "deco",
+    "name": "Deco",
+    "displayName": "Deco",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO"
+    ]
+  },
+  {
+    "id": "cesc-fabregas-retirado",
+    "playerId": "cesc-fabregas",
+    "name": "Cesc Fàbregas",
+    "displayName": "Cesc Fàbregas",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO",
+      "MCD",
+      "SD"
+    ]
+  },
+  {
+    "id": "juan-sebastian-veron-retirado",
+    "playerId": "juan-sebastian-veron",
+    "name": "Juan Sebastián Verón",
+    "displayName": "Juan Sebastián Verón",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "socrates-retirado",
+    "playerId": "socrates",
+    "name": "Sócrates",
+    "displayName": "Sócrates",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO"
+    ]
+  },
+  {
+    "id": "didi-retirado",
+    "playerId": "didi",
+    "name": "Didi",
+    "displayName": "Didi",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO"
+    ]
+  },
+  {
+    "id": "guti-retirado",
+    "playerId": "guti",
+    "name": "Guti",
+    "displayName": "Guti",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO",
+      "DC"
+    ]
+  },
+  {
+    "id": "ivan-rakitic-retirado",
+    "playerId": "ivan-rakitic",
+    "name": "Ivan Rakitić",
+    "displayName": "Ivan Rakitić",
+    "type": "retirado",
+    "position": "MC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO",
+      "MCD"
+    ]
+  },
+  {
+    "id": "zinedine-zidane-retirado",
+    "playerId": "zinedine-zidane",
+    "name": "Zinedine Zidane",
+    "displayName": "Zinedine Zidane",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "MI"
+    ]
+  },
+  {
+    "id": "diego-maradona-retirado",
+    "playerId": "diego-maradona",
+    "name": "Diego Maradona",
+    "displayName": "Diego Maradona",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "DC"
+    ]
+  },
+  {
+    "id": "michel-platini-retirado",
+    "playerId": "michel-platini",
+    "name": "Michel Platini",
+    "displayName": "Michel Platini",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "SD"
+    ]
+  },
+  {
+    "id": "kaka-retirado",
+    "playerId": "kaka",
+    "name": "Kaká",
+    "displayName": "Kaká",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "ronaldinho-retirado",
+    "playerId": "ronaldinho",
+    "name": "Ronaldinho",
+    "displayName": "Ronaldinho",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "SD"
+    ]
+  },
+  {
+    "id": "johan-cruyff-retirado",
+    "playerId": "johan-cruyff",
+    "name": "Johan Cruyff",
+    "displayName": "Johan Cruyff",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DC",
+      "EI",
+      "SD"
+    ]
+  },
+  {
+    "id": "juan-roman-riquelme-retirado",
+    "playerId": "juan-roman-riquelme",
+    "name": "Juan Román Riquelme",
+    "displayName": "Juan Román Riquelme",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "dennis-bergkamp-retirado",
+    "playerId": "dennis-bergkamp",
+    "name": "Dennis Bergkamp",
+    "displayName": "Dennis Bergkamp",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "DC"
+    ]
+  },
+  {
+    "id": "roberto-baggio-retirado",
+    "playerId": "roberto-baggio",
+    "name": "Roberto Baggio",
+    "displayName": "Roberto Baggio",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "DC"
+    ]
+  },
+  {
+    "id": "rui-costa-retirado",
+    "playerId": "rui-costa",
+    "name": "Rui Costa",
+    "displayName": "Rui Costa",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "pavel-nedved-retirado",
+    "playerId": "pavel-nedved",
+    "name": "Pavel Nedvěd",
+    "displayName": "Pavel Nedvěd",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI",
+      "MC",
+      "EI"
+    ]
+  },
+  {
+    "id": "mesut-ozil-retirado",
+    "playerId": "mesut-ozil",
+    "name": "Mesut Özil",
+    "displayName": "Mesut Özil",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED"
+    ]
+  },
+  {
+    "id": "david-silva-retirado",
+    "playerId": "david-silva",
+    "name": "David Silva",
+    "displayName": "David Silva",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "EI"
+    ]
+  },
+  {
+    "id": "francesco-totti-retirado",
+    "playerId": "francesco-totti",
+    "name": "Francesco Totti",
+    "displayName": "Francesco Totti",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "DC"
+    ]
+  },
+  {
+    "id": "michael-laudrup-retirado",
+    "playerId": "michael-laudrup",
+    "name": "Michael Laudrup",
+    "displayName": "Michael Laudrup",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "EI",
+      "SD"
+    ]
+  },
+  {
+    "id": "gheorghe-hagi-retirado",
+    "playerId": "gheorghe-hagi",
+    "name": "Gheorghe Hagi",
+    "displayName": "Gheorghe Hagi",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI",
+      "SD"
+    ]
+  },
+  {
+    "id": "bobby-charlton-retirado",
+    "playerId": "bobby-charlton",
+    "name": "Bobby Charlton",
+    "displayName": "Bobby Charlton",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MC",
+      "SD"
+    ]
+  },
+  {
+    "id": "rivaldo-retirado",
+    "playerId": "rivaldo",
+    "name": "Rivaldo",
+    "displayName": "Rivaldo",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "SD",
+      "DC"
+    ]
+  },
+  {
+    "id": "zico-retirado",
+    "playerId": "zico",
+    "name": "Zico",
+    "displayName": "Zico",
+    "type": "retirado",
+    "position": "MCO",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "thierry-henry-retirado",
+    "playerId": "thierry-henry",
+    "name": "Thierry Henry",
+    "displayName": "Thierry Henry",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI"
+    ]
+  },
+  {
+    "id": "ryan-giggs-retirado",
+    "playerId": "ryan-giggs",
+    "name": "Ryan Giggs",
+    "displayName": "Ryan Giggs",
+    "type": "retirado",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI",
+      "MC"
+    ]
+  },
+  {
+    "id": "franck-ribery-retirado",
+    "playerId": "franck-ribery",
+    "name": "Franck Ribéry",
+    "displayName": "Franck Ribéry",
+    "type": "retirado",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED",
+      "MI"
+    ]
+  },
+  {
+    "id": "eden-hazard-retirado",
+    "playerId": "eden-hazard",
+    "name": "Eden Hazard",
+    "displayName": "Eden Hazard",
+    "type": "retirado",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MCO",
+      "ED"
+    ]
+  },
+  {
+    "id": "hristo-stoichkov-retirado",
+    "playerId": "hristo-stoichkov",
+    "name": "Hristo Stoichkov",
+    "displayName": "Hristo Stoichkov",
+    "type": "retirado",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DC",
+      "SD"
+    ]
+  },
+  {
+    "id": "paco-gento-retirado",
+    "playerId": "paco-gento",
+    "name": "Paco Gento",
+    "displayName": "Paco Gento",
+    "type": "retirado",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI"
+    ]
+  },
+  {
+    "id": "robert-pires-retirado",
+    "playerId": "robert-pires",
+    "name": "Robert Pirès",
+    "displayName": "Robert Pirès",
+    "type": "retirado",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI",
+      "ED"
+    ]
+  },
+  {
+    "id": "marc-overmars-retirado",
+    "playerId": "marc-overmars",
+    "name": "Marc Overmars",
+    "displayName": "Marc Overmars",
+    "type": "retirado",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED"
+    ]
+  },
+  {
+    "id": "david-ginola-retirado",
+    "playerId": "david-ginola",
+    "name": "David Ginola",
+    "displayName": "David Ginola",
+    "type": "retirado",
+    "position": "EI",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI",
+      "ED"
+    ]
+  },
+  {
+    "id": "luis-figo-retirado",
+    "playerId": "luis-figo",
+    "name": "Luís Figo",
+    "displayName": "Luís Figo",
+    "type": "retirado",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "MD"
+    ]
+  },
+  {
+    "id": "arjen-robben-retirado",
+    "playerId": "arjen-robben",
+    "name": "Arjen Robben",
+    "displayName": "Arjen Robben",
+    "type": "retirado",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI"
+    ]
+  },
+  {
+    "id": "david-beckham-retirado",
+    "playerId": "david-beckham",
+    "name": "David Beckham",
+    "displayName": "David Beckham",
+    "type": "retirado",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MD",
+      "MC"
+    ]
+  },
+  {
+    "id": "garrincha-retirado",
+    "playerId": "garrincha",
+    "name": "Garrincha",
+    "displayName": "Garrincha",
+    "type": "retirado",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MD"
+    ]
+  },
+  {
+    "id": "george-best-retirado",
+    "playerId": "george-best",
+    "name": "George Best",
+    "displayName": "George Best",
+    "type": "retirado",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "SD"
+    ]
+  },
+  {
+    "id": "jairzinho-retirado",
+    "playerId": "jairzinho",
+    "name": "Jairzinho",
+    "displayName": "Jairzinho",
+    "type": "retirado",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "DC",
+      "EI"
+    ]
+  },
+  {
+    "id": "gareth-bale-retirado",
+    "playerId": "gareth-bale",
+    "name": "Gareth Bale",
+    "displayName": "Gareth Bale",
+    "type": "retirado",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "LI",
+      "SD"
+    ]
+  },
+  {
+    "id": "angel-di-maria-retirado",
+    "playerId": "angel-di-maria",
+    "name": "Ángel Di María",
+    "displayName": "Ángel Di María",
+    "type": "retirado",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "MC",
+      "MCO"
+    ]
+  },
+  {
+    "id": "freddie-ljungberg-retirado",
+    "playerId": "freddie-ljungberg",
+    "name": "Freddie Ljungberg",
+    "displayName": "Freddie Ljungberg",
+    "type": "retirado",
+    "position": "ED",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "MI",
+      "MD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "pele-retirado",
+    "playerId": "pele",
+    "name": "Pelé",
+    "displayName": "Pelé",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "ronaldo-nazario-retirado",
+    "playerId": "ronaldo-nazario",
+    "name": "Ronaldo Nazário",
+    "displayName": "Ronaldo Nazário",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "romario-retirado",
+    "playerId": "romario",
+    "name": "Romário",
+    "displayName": "Romário",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "marco-van-basten-retirado",
+    "playerId": "marco-van-basten",
+    "name": "Marco van Basten",
+    "displayName": "Marco van Basten",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "gerd-muller-retirado",
+    "playerId": "gerd-muller",
+    "name": "Gerd Müller",
+    "displayName": "Gerd Müller",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "ferenc-puskas-retirado",
+    "playerId": "ferenc-puskas",
+    "name": "Ferenc Puskás",
+    "displayName": "Ferenc Puskás",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "EI"
+    ]
+  },
+  {
+    "id": "alfredo-di-stefano-retirado",
+    "playerId": "alfredo-di-stefano",
+    "name": "Alfredo Di Stéfano",
+    "displayName": "Alfredo Di Stéfano",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "MCO",
+      "MC"
+    ]
+  },
+  {
+    "id": "eusebio-retirado",
+    "playerId": "eusebio",
+    "name": "Eusébio",
+    "displayName": "Eusébio",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "gabriel-batistuta-retirado",
+    "playerId": "gabriel-batistuta",
+    "name": "Gabriel Batistuta",
+    "displayName": "Gabriel Batistuta",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "andriy-shevchenko-retirado",
+    "playerId": "andriy-shevchenko",
+    "name": "Andriy Shevchenko",
+    "displayName": "Andriy Shevchenko",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "didier-drogba-retirado",
+    "playerId": "didier-drogba",
+    "name": "Didier Drogba",
+    "displayName": "Didier Drogba",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "samuel-eto-o-retirado",
+    "playerId": "samuel-eto-o",
+    "name": "Samuel Eto'o",
+    "displayName": "Samuel Eto'o",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "ED",
+      "EI"
+    ]
+  },
+  {
+    "id": "wayne-rooney-retirado",
+    "playerId": "wayne-rooney",
+    "name": "Wayne Rooney",
+    "displayName": "Wayne Rooney",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "MCO",
+      "MC"
+    ]
+  },
+  {
+    "id": "sergio-aguero-retirado",
+    "playerId": "sergio-aguero",
+    "name": "Sergio Agüero",
+    "displayName": "Sergio Agüero",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "fernando-torres-retirado",
+    "playerId": "fernando-torres",
+    "name": "Fernando Torres",
+    "displayName": "Fernando Torres",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "david-villa-retirado",
+    "playerId": "david-villa",
+    "name": "David Villa",
+    "displayName": "David Villa",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "EI",
+      "SD"
+    ]
+  },
+  {
+    "id": "raul-gonzalez-retirado",
+    "playerId": "raul-gonzalez",
+    "name": "Raúl González",
+    "displayName": "Raúl González",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "ruud-van-nistelrooy-retirado",
+    "playerId": "ruud-van-nistelrooy",
+    "name": "Ruud van Nistelrooy",
+    "displayName": "Ruud van Nistelrooy",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "miroslav-klose-retirado",
+    "playerId": "miroslav-klose",
+    "name": "Miroslav Klose",
+    "displayName": "Miroslav Klose",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "filippo-inzaghi-retirado",
+    "playerId": "filippo-inzaghi",
+    "name": "Filippo Inzaghi",
+    "displayName": "Filippo Inzaghi",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "alan-shearer-retirado",
+    "playerId": "alan-shearer",
+    "name": "Alan Shearer",
+    "displayName": "Alan Shearer",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "hugo-sanchez-retirado",
+    "playerId": "hugo-sanchez",
+    "name": "Hugo Sánchez",
+    "displayName": "Hugo Sánchez",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "zlatan-ibrahimovic-retirado",
+    "playerId": "zlatan-ibrahimovic",
+    "name": "Zlatan Ibrahimović",
+    "displayName": "Zlatan Ibrahimović",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "robin-van-persie-retirado",
+    "playerId": "robin-van-persie",
+    "name": "Robin van Persie",
+    "displayName": "Robin van Persie",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "ED"
+    ]
+  },
+  {
+    "id": "michael-owen-retirado",
+    "playerId": "michael-owen",
+    "name": "Michael Owen",
+    "displayName": "Michael Owen",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "gary-lineker-retirado",
+    "playerId": "gary-lineker",
+    "name": "Gary Lineker",
+    "displayName": "Gary Lineker",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "jurgen-klinsmann-retirado",
+    "playerId": "jurgen-klinsmann",
+    "name": "Jürgen Klinsmann",
+    "displayName": "Jürgen Klinsmann",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "ian-rush-retirado",
+    "playerId": "ian-rush",
+    "name": "Ian Rush",
+    "displayName": "Ian Rush",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "kenny-dalglish-retirado",
+    "playerId": "kenny-dalglish",
+    "name": "Kenny Dalglish",
+    "displayName": "Kenny Dalglish",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "emilio-butragueno-retirado",
+    "playerId": "emilio-butragueno",
+    "name": "Emilio Butragueño",
+    "displayName": "Emilio Butragueño",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "javier-saviola-retirado",
+    "playerId": "javier-saviola",
+    "name": "Javier Saviola",
+    "displayName": "Javier Saviola",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "adriano-retirado",
+    "playerId": "adriano",
+    "name": "Adriano",
+    "displayName": "Adriano",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "diego-forlan-retirado",
+    "playerId": "diego-forlan",
+    "name": "Diego Forlán",
+    "displayName": "Diego Forlán",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "hernan-crespo-retirado",
+    "playerId": "hernan-crespo",
+    "name": "Hernán Crespo",
+    "displayName": "Hernán Crespo",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "mario-gomez-retirado",
+    "playerId": "mario-gomez",
+    "name": "Mario Gómez",
+    "displayName": "Mario Gómez",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "carlos-tevez-retirado",
+    "playerId": "carlos-tevez",
+    "name": "Carlos Tévez",
+    "displayName": "Carlos Tévez",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "davor-suker-retirado",
+    "playerId": "davor-suker",
+    "name": "Davor Šuker",
+    "displayName": "Davor Šuker",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "george-weah-retirado",
+    "playerId": "george-weah",
+    "name": "George Weah",
+    "displayName": "George Weah",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "jean-pierre-papin-retirado",
+    "playerId": "jean-pierre-papin",
+    "name": "Jean-Pierre Papin",
+    "displayName": "Jean-Pierre Papin",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "paolo-rossi-retirado",
+    "playerId": "paolo-rossi",
+    "name": "Paolo Rossi",
+    "displayName": "Paolo Rossi",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "just-fontaine-retirado",
+    "playerId": "just-fontaine",
+    "name": "Just Fontaine",
+    "displayName": "Just Fontaine",
+    "type": "retirado",
+    "position": "DC",
+    "season": null,
+    "team": null,
+    "secondaryPositions": []
+  },
+  {
+    "id": "cristiano-ronaldo-2007-08-manchester-united",
+    "playerId": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "displayName": "Cristiano Ronaldo (Manchester United 2007/08)",
+    "type": "retro",
+    "position": "ED",
+    "season": "2007/08",
+    "team": "Manchester United",
+    "secondaryPositions": [
+      "EI",
+      "DC"
+    ]
+  },
+  {
+    "id": "cristiano-ronaldo-2011-12-real-madrid",
+    "playerId": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "displayName": "Cristiano Ronaldo (Real Madrid 2011/12)",
+    "type": "retro",
+    "position": "EI",
+    "season": "2011/12",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "ED",
+      "DC"
+    ]
+  },
+  {
+    "id": "cristiano-ronaldo-2016-17-real-madrid",
+    "playerId": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "displayName": "Cristiano Ronaldo (Real Madrid 2016/17)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2016/17",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "EI",
+      "ED"
+    ]
+  },
+  {
+    "id": "cristiano-ronaldo-2018-19-juventus",
+    "playerId": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "displayName": "Cristiano Ronaldo (Juventus 2018/19)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2018/19",
+    "team": "Juventus",
+    "secondaryPositions": [
+      "EI",
+      "ED"
+    ]
+  },
+  {
+    "id": "lionel-messi-2008-09-barcelona",
+    "playerId": "lionel-messi",
+    "name": "Lionel Messi",
+    "displayName": "Lionel Messi (Barcelona 2008/09)",
+    "type": "retro",
+    "position": "ED",
+    "season": "2008/09",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "DC",
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "lionel-messi-2011-12-barcelona",
+    "playerId": "lionel-messi",
+    "name": "Lionel Messi",
+    "displayName": "Lionel Messi (Barcelona 2011/12)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2011/12",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "ED",
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "lionel-messi-2014-15-barcelona",
+    "playerId": "lionel-messi",
+    "name": "Lionel Messi",
+    "displayName": "Lionel Messi (Barcelona 2014/15)",
+    "type": "retro",
+    "position": "ED",
+    "season": "2014/15",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "DC",
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "lionel-messi-2022-argentina",
+    "playerId": "lionel-messi",
+    "name": "Lionel Messi",
+    "displayName": "Lionel Messi (Argentina 2022)",
+    "type": "retro",
+    "position": "MCO",
+    "season": "2022",
+    "team": "Argentina",
+    "secondaryPositions": [
+      "DC",
+      "SD",
+      "ED"
+    ]
+  },
+  {
+    "id": "ronaldo-nazario-1996-97-barcelona",
+    "playerId": "ronaldo-nazario",
+    "name": "Ronaldo Nazário",
+    "displayName": "Ronaldo Nazário (Barcelona 1996/97)",
+    "type": "retro",
+    "position": "DC",
+    "season": "1996/97",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "ronaldo-nazario-1997-98-inter",
+    "playerId": "ronaldo-nazario",
+    "name": "Ronaldo Nazário",
+    "displayName": "Ronaldo Nazário (Inter 1997/98)",
+    "type": "retro",
+    "position": "DC",
+    "season": "1997/98",
+    "team": "Inter",
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "ronaldo-nazario-2002-brasil",
+    "playerId": "ronaldo-nazario",
+    "name": "Ronaldo Nazário",
+    "displayName": "Ronaldo Nazário (Brasil 2002)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2002",
+    "team": "Brasil",
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "ronaldinho-2005-06-barcelona",
+    "playerId": "ronaldinho",
+    "name": "Ronaldinho",
+    "displayName": "Ronaldinho (Barcelona 2005/06)",
+    "type": "retro",
+    "position": "EI",
+    "season": "2005/06",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "MCO",
+      "SD"
+    ]
+  },
+  {
+    "id": "kaka-2006-07-ac-milan",
+    "playerId": "kaka",
+    "name": "Kaká",
+    "displayName": "Kaká (AC Milan 2006/07)",
+    "type": "retro",
+    "position": "MCO",
+    "season": "2006/07",
+    "team": "AC Milan",
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "zinedine-zidane-1997-98-juventus",
+    "playerId": "zinedine-zidane",
+    "name": "Zinedine Zidane",
+    "displayName": "Zinedine Zidane (Juventus 1997/98)",
+    "type": "retro",
+    "position": "MCO",
+    "season": "1997/98",
+    "team": "Juventus",
+    "secondaryPositions": [
+      "MC",
+      "MI"
+    ]
+  },
+  {
+    "id": "zinedine-zidane-2001-02-real-madrid",
+    "playerId": "zinedine-zidane",
+    "name": "Zinedine Zidane",
+    "displayName": "Zinedine Zidane (Real Madrid 2001/02)",
+    "type": "retro",
+    "position": "MCO",
+    "season": "2001/02",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "MC",
+      "MI"
+    ]
+  },
+  {
+    "id": "diego-maradona-1986-argentina",
+    "playerId": "diego-maradona",
+    "name": "Diego Maradona",
+    "displayName": "Diego Maradona (Argentina 1986)",
+    "type": "retro",
+    "position": "MCO",
+    "season": "1986",
+    "team": "Argentina",
+    "secondaryPositions": [
+      "SD",
+      "DC"
+    ]
+  },
+  {
+    "id": "diego-maradona-1986-87-napoli",
+    "playerId": "diego-maradona",
+    "name": "Diego Maradona",
+    "displayName": "Diego Maradona (Napoli 1986/87)",
+    "type": "retro",
+    "position": "MCO",
+    "season": "1986/87",
+    "team": "Napoli",
+    "secondaryPositions": [
+      "SD",
+      "DC"
+    ]
+  },
+  {
+    "id": "pele-1970-brasil",
+    "playerId": "pele",
+    "name": "Pelé",
+    "displayName": "Pelé (Brasil 1970)",
+    "type": "retro",
+    "position": "DC",
+    "season": "1970",
+    "team": "Brasil",
+    "secondaryPositions": [
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "johan-cruyff-1973-74-barcelona",
+    "playerId": "johan-cruyff",
+    "name": "Johan Cruyff",
+    "displayName": "Johan Cruyff (Barcelona 1973/74)",
+    "type": "retro",
+    "position": "DC",
+    "season": "1973/74",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "SD",
+      "MCO",
+      "EI"
+    ]
+  },
+  {
+    "id": "thierry-henry-2003-04-arsenal",
+    "playerId": "thierry-henry",
+    "name": "Thierry Henry",
+    "displayName": "Thierry Henry (Arsenal 2003/04)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2003/04",
+    "team": "Arsenal",
+    "secondaryPositions": []
+  },
+  {
+    "id": "thierry-henry-2008-09-barcelona",
+    "playerId": "thierry-henry",
+    "name": "Thierry Henry",
+    "displayName": "Thierry Henry (Barcelona 2008/09)",
+    "type": "retro",
+    "position": "EI",
+    "season": "2008/09",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "DC"
+    ]
+  },
+  {
+    "id": "luis-suarez-2013-14-liverpool",
+    "playerId": "luis-suarez",
+    "name": "Luis Suárez",
+    "displayName": "Luis Suárez (Liverpool 2013/14)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2013/14",
+    "team": "Liverpool",
+    "secondaryPositions": [
+      "SD",
+      "ED"
+    ]
+  },
+  {
+    "id": "luis-suarez-2015-16-barcelona",
+    "playerId": "luis-suarez",
+    "name": "Luis Suárez",
+    "displayName": "Luis Suárez (Barcelona 2015/16)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2015/16",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "SD",
+      "ED"
+    ]
+  },
+  {
+    "id": "neymar-2014-15-barcelona",
+    "playerId": "neymar",
+    "name": "Neymar",
+    "displayName": "Neymar (Barcelona 2014/15)",
+    "type": "retro",
+    "position": "EI",
+    "season": "2014/15",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "MCO",
+      "SD"
+    ]
+  },
+  {
+    "id": "neymar-2017-18-psg",
+    "playerId": "neymar",
+    "name": "Neymar",
+    "displayName": "Neymar (PSG 2017/18)",
+    "type": "retro",
+    "position": "EI",
+    "season": "2017/18",
+    "team": "PSG",
+    "secondaryPositions": [
+      "MCO",
+      "SD"
+    ]
+  },
+  {
+    "id": "gareth-bale-2012-13-tottenham",
+    "playerId": "gareth-bale",
+    "name": "Gareth Bale",
+    "displayName": "Gareth Bale (Tottenham 2012/13)",
+    "type": "retro",
+    "position": "EI",
+    "season": "2012/13",
+    "team": "Tottenham",
+    "secondaryPositions": [
+      "MCO",
+      "ED",
+      "MI"
+    ]
+  },
+  {
+    "id": "gareth-bale-2013-14-real-madrid",
+    "playerId": "gareth-bale",
+    "name": "Gareth Bale",
+    "displayName": "Gareth Bale (Real Madrid 2013/14)",
+    "type": "retro",
+    "position": "ED",
+    "season": "2013/14",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "EI",
+      "LI",
+      "SD"
+    ]
+  },
+  {
+    "id": "eden-hazard-2018-19-chelsea",
+    "playerId": "eden-hazard",
+    "name": "Eden Hazard",
+    "displayName": "Eden Hazard (Chelsea 2018/19)",
+    "type": "retro",
+    "position": "EI",
+    "season": "2018/19",
+    "team": "Chelsea",
+    "secondaryPositions": [
+      "MCO",
+      "ED"
+    ]
+  },
+  {
+    "id": "mohamed-salah-2017-18-liverpool",
+    "playerId": "mohamed-salah",
+    "name": "Mohamed Salah",
+    "displayName": "Mohamed Salah (Liverpool 2017/18)",
+    "type": "retro",
+    "position": "ED",
+    "season": "2017/18",
+    "team": "Liverpool",
+    "secondaryPositions": [
+      "DC",
+      "SD"
+    ]
+  },
+  {
+    "id": "sergio-ramos-2013-14-real-madrid",
+    "playerId": "sergio-ramos",
+    "name": "Sergio Ramos",
+    "displayName": "Sergio Ramos (Real Madrid 2013/14)",
+    "type": "retro",
+    "position": "DFC",
+    "season": "2013/14",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "LD"
+    ]
+  },
+  {
+    "id": "sergio-ramos-2005-06-real-madrid",
+    "playerId": "sergio-ramos",
+    "name": "Sergio Ramos",
+    "displayName": "Sergio Ramos (Real Madrid 2005/06)",
+    "type": "retro",
+    "position": "LD",
+    "season": "2005/06",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "DFC"
+    ]
+  },
+  {
+    "id": "marcelo-2016-17-real-madrid",
+    "playerId": "marcelo",
+    "name": "Marcelo",
+    "displayName": "Marcelo (Real Madrid 2016/17)",
+    "type": "retro",
+    "position": "LI",
+    "season": "2016/17",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "MI"
+    ]
+  },
+  {
+    "id": "dani-alves-2010-11-barcelona",
+    "playerId": "dani-alves",
+    "name": "Dani Alves",
+    "displayName": "Dani Alves (Barcelona 2010/11)",
+    "type": "retro",
+    "position": "LD",
+    "season": "2010/11",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "MD",
+      "MC"
+    ]
+  },
+  {
+    "id": "roberto-carlos-2002-brasil",
+    "playerId": "roberto-carlos",
+    "name": "Roberto Carlos",
+    "displayName": "Roberto Carlos (Brasil 2002)",
+    "type": "retro",
+    "position": "LI",
+    "season": "2002",
+    "team": "Brasil",
+    "secondaryPositions": [
+      "MI"
+    ]
+  },
+  {
+    "id": "cafu-2002-brasil",
+    "playerId": "cafu",
+    "name": "Cafu",
+    "displayName": "Cafu (Brasil 2002)",
+    "type": "retro",
+    "position": "LD",
+    "season": "2002",
+    "team": "Brasil",
+    "secondaryPositions": [
+      "MD"
+    ]
+  },
+  {
+    "id": "paolo-maldini-1993-94-ac-milan",
+    "playerId": "paolo-maldini",
+    "name": "Paolo Maldini",
+    "displayName": "Paolo Maldini (AC Milan 1993/94)",
+    "type": "retro",
+    "position": "LI",
+    "season": "1993/94",
+    "team": "AC Milan",
+    "secondaryPositions": [
+      "DFC"
+    ]
+  },
+  {
+    "id": "paolo-maldini-2002-03-ac-milan",
+    "playerId": "paolo-maldini",
+    "name": "Paolo Maldini",
+    "displayName": "Paolo Maldini (AC Milan 2002/03)",
+    "type": "retro",
+    "position": "DFC",
+    "season": "2002/03",
+    "team": "AC Milan",
+    "secondaryPositions": [
+      "LI"
+    ]
+  },
+  {
+    "id": "fabio-cannavaro-2006-italia",
+    "playerId": "fabio-cannavaro",
+    "name": "Fabio Cannavaro",
+    "displayName": "Fabio Cannavaro (Italia 2006)",
+    "type": "retro",
+    "position": "DFC",
+    "season": "2006",
+    "team": "Italia",
+    "secondaryPositions": []
+  },
+  {
+    "id": "carles-puyol-2008-09-barcelona",
+    "playerId": "carles-puyol",
+    "name": "Carles Puyol",
+    "displayName": "Carles Puyol (Barcelona 2008/09)",
+    "type": "retro",
+    "position": "DFC",
+    "season": "2008/09",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "LD",
+      "LI"
+    ]
+  },
+  {
+    "id": "gerard-pique-2010-11-barcelona",
+    "playerId": "gerard-pique",
+    "name": "Gerard Piqué",
+    "displayName": "Gerard Piqué (Barcelona 2010/11)",
+    "type": "retro",
+    "position": "DFC",
+    "season": "2010/11",
+    "team": "Barcelona",
+    "secondaryPositions": []
+  },
+  {
+    "id": "virgil-van-dijk-2018-19-liverpool",
+    "playerId": "virgil-van-dijk",
+    "name": "Virgil van Dijk",
+    "displayName": "Virgil van Dijk (Liverpool 2018/19)",
+    "type": "retro",
+    "position": "DFC",
+    "season": "2018/19",
+    "team": "Liverpool",
+    "secondaryPositions": []
+  },
+  {
+    "id": "iker-casillas-2009-10-real-madrid",
+    "playerId": "iker-casillas",
+    "name": "Iker Casillas",
+    "displayName": "Iker Casillas (Real Madrid 2009/10)",
+    "type": "retro",
+    "position": "POR",
+    "season": "2009/10",
+    "team": "Real Madrid",
+    "secondaryPositions": []
+  },
+  {
+    "id": "iker-casillas-2010-espana",
+    "playerId": "iker-casillas",
+    "name": "Iker Casillas",
+    "displayName": "Iker Casillas (España 2010)",
+    "type": "retro",
+    "position": "POR",
+    "season": "2010",
+    "team": "España",
+    "secondaryPositions": []
+  },
+  {
+    "id": "gianluigi-buffon-2006-italia",
+    "playerId": "gianluigi-buffon",
+    "name": "Gianluigi Buffon",
+    "displayName": "Gianluigi Buffon (Italia 2006)",
+    "type": "retro",
+    "position": "POR",
+    "season": "2006",
+    "team": "Italia",
+    "secondaryPositions": []
+  },
+  {
+    "id": "manuel-neuer-2013-14-bayern-munich",
+    "playerId": "manuel-neuer",
+    "name": "Manuel Neuer",
+    "displayName": "Manuel Neuer (Bayern Múnich 2013/14)",
+    "type": "retro",
+    "position": "POR",
+    "season": "2013/14",
+    "team": "Bayern Múnich",
+    "secondaryPositions": []
+  },
+  {
+    "id": "petr-cech-2004-05-chelsea",
+    "playerId": "petr-cech",
+    "name": "Petr Čech",
+    "displayName": "Petr Čech (Chelsea 2004/05)",
+    "type": "retro",
+    "position": "POR",
+    "season": "2004/05",
+    "team": "Chelsea",
+    "secondaryPositions": []
+  },
+  {
+    "id": "oliver-kahn-2002-alemania",
+    "playerId": "oliver-kahn",
+    "name": "Oliver Kahn",
+    "displayName": "Oliver Kahn (Alemania 2002)",
+    "type": "retro",
+    "position": "POR",
+    "season": "2002",
+    "team": "Alemania",
+    "secondaryPositions": []
+  },
+  {
+    "id": "david-de-gea-2017-18-manchester-united",
+    "playerId": "david-de-gea",
+    "name": "David de Gea",
+    "displayName": "David de Gea (Manchester United 2017/18)",
+    "type": "retro",
+    "position": "POR",
+    "season": "2017/18",
+    "team": "Manchester United",
+    "secondaryPositions": []
+  },
+  {
+    "id": "courtois-2021-22-real-madrid",
+    "playerId": "courtois",
+    "name": "Courtois",
+    "displayName": "Courtois (Real Madrid 2021/22)",
+    "type": "retro",
+    "position": "POR",
+    "season": "2021/22",
+    "team": "Real Madrid",
+    "secondaryPositions": []
+  },
+  {
+    "id": "xavi-hernandez-2010-11-barcelona",
+    "playerId": "xavi-hernandez",
+    "name": "Xavi Hernández",
+    "displayName": "Xavi Hernández (Barcelona 2010/11)",
+    "type": "retro",
+    "position": "MC",
+    "season": "2010/11",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "MCD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "andres-iniesta-2012-espana",
+    "playerId": "andres-iniesta",
+    "name": "Andrés Iniesta",
+    "displayName": "Andrés Iniesta (España 2012)",
+    "type": "retro",
+    "position": "MC",
+    "season": "2012",
+    "team": "España",
+    "secondaryPositions": [
+      "EI",
+      "MCO"
+    ]
+  },
+  {
+    "id": "luka-modric-2017-18-real-madrid",
+    "playerId": "luka-modric",
+    "name": "Luka Modrić",
+    "displayName": "Luka Modrić (Real Madrid 2017/18)",
+    "type": "retro",
+    "position": "MC",
+    "season": "2017/18",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "MCO",
+      "MCD"
+    ]
+  },
+  {
+    "id": "toni-kroos-2016-17-real-madrid",
+    "playerId": "toni-kroos",
+    "name": "Toni Kroos",
+    "displayName": "Toni Kroos (Real Madrid 2016/17)",
+    "type": "retro",
+    "position": "MC",
+    "season": "2016/17",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "MCD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "sergio-busquets-2010-11-barcelona",
+    "playerId": "sergio-busquets",
+    "name": "Sergio Busquets",
+    "displayName": "Sergio Busquets (Barcelona 2010/11)",
+    "type": "retro",
+    "position": "MCD",
+    "season": "2010/11",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "xabi-alonso-2008-09-liverpool",
+    "playerId": "xabi-alonso",
+    "name": "Xabi Alonso",
+    "displayName": "Xabi Alonso (Liverpool 2008/09)",
+    "type": "retro",
+    "position": "MCD",
+    "season": "2008/09",
+    "team": "Liverpool",
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "andrea-pirlo-2011-12-juventus",
+    "playerId": "andrea-pirlo",
+    "name": "Andrea Pirlo",
+    "displayName": "Andrea Pirlo (Juventus 2011/12)",
+    "type": "retro",
+    "position": "MCD",
+    "season": "2011/12",
+    "team": "Juventus",
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "steven-gerrard-2004-05-liverpool",
+    "playerId": "steven-gerrard",
+    "name": "Steven Gerrard",
+    "displayName": "Steven Gerrard (Liverpool 2004/05)",
+    "type": "retro",
+    "position": "MC",
+    "season": "2004/05",
+    "team": "Liverpool",
+    "secondaryPositions": [
+      "MCD",
+      "MCO",
+      "MD"
+    ]
+  },
+  {
+    "id": "frank-lampard-2009-10-chelsea",
+    "playerId": "frank-lampard",
+    "name": "Frank Lampard",
+    "displayName": "Frank Lampard (Chelsea 2009/10)",
+    "type": "retro",
+    "position": "MC",
+    "season": "2009/10",
+    "team": "Chelsea",
+    "secondaryPositions": [
+      "MCO"
+    ]
+  },
+  {
+    "id": "paul-scholes-2006-07-manchester-united",
+    "playerId": "paul-scholes",
+    "name": "Paul Scholes",
+    "displayName": "Paul Scholes (Manchester United 2006/07)",
+    "type": "retro",
+    "position": "MC",
+    "season": "2006/07",
+    "team": "Manchester United",
+    "secondaryPositions": [
+      "MCO",
+      "SD"
+    ]
+  },
+  {
+    "id": "patrick-vieira-2003-04-arsenal",
+    "playerId": "patrick-vieira",
+    "name": "Patrick Vieira",
+    "displayName": "Patrick Vieira (Arsenal 2003/04)",
+    "type": "retro",
+    "position": "MCD",
+    "season": "2003/04",
+    "team": "Arsenal",
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "claude-makelele-2004-05-chelsea",
+    "playerId": "claude-makelele",
+    "name": "Claude Makélélé",
+    "displayName": "Claude Makélélé (Chelsea 2004/05)",
+    "type": "retro",
+    "position": "MCD",
+    "season": "2004/05",
+    "team": "Chelsea",
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "mesut-ozil-2011-12-real-madrid",
+    "playerId": "mesut-ozil",
+    "name": "Mesut Özil",
+    "displayName": "Mesut Özil (Real Madrid 2011/12)",
+    "type": "retro",
+    "position": "MCO",
+    "season": "2011/12",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "ED"
+    ]
+  },
+  {
+    "id": "david-silva-2017-18-manchester-city",
+    "playerId": "david-silva",
+    "name": "David Silva",
+    "displayName": "David Silva (Manchester City 2017/18)",
+    "type": "retro",
+    "position": "MCO",
+    "season": "2017/18",
+    "team": "Manchester City",
+    "secondaryPositions": [
+      "MC",
+      "EI"
+    ]
+  },
+  {
+    "id": "kevin-de-bruyne-2019-20-manchester-city",
+    "playerId": "kevin-de-bruyne",
+    "name": "Kevin De Bruyne",
+    "displayName": "Kevin De Bruyne (Manchester City 2019/20)",
+    "type": "retro",
+    "position": "MC",
+    "season": "2019/20",
+    "team": "Manchester City",
+    "secondaryPositions": [
+      "MCO",
+      "ED"
+    ]
+  },
+  {
+    "id": "james-rodriguez-2014-colombia",
+    "playerId": "james-rodriguez",
+    "name": "James Rodríguez",
+    "displayName": "James Rodríguez (Colombia 2014)",
+    "type": "retro",
+    "position": "MCO",
+    "season": "2014",
+    "team": "Colombia",
+    "secondaryPositions": [
+      "ED",
+      "MC"
+    ]
+  },
+  {
+    "id": "isco-2016-17-real-madrid",
+    "playerId": "isco",
+    "name": "Isco",
+    "displayName": "Isco (Real Madrid 2016/17)",
+    "type": "retro",
+    "position": "MCO",
+    "season": "2016/17",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "MC",
+      "EI"
+    ]
+  },
+  {
+    "id": "arjen-robben-2012-13-bayern-munich",
+    "playerId": "arjen-robben",
+    "name": "Arjen Robben",
+    "displayName": "Arjen Robben (Bayern Múnich 2012/13)",
+    "type": "retro",
+    "position": "ED",
+    "season": "2012/13",
+    "team": "Bayern Múnich",
+    "secondaryPositions": [
+      "EI"
+    ]
+  },
+  {
+    "id": "franck-ribery-2012-13-bayern-munich",
+    "playerId": "franck-ribery",
+    "name": "Franck Ribéry",
+    "displayName": "Franck Ribéry (Bayern Múnich 2012/13)",
+    "type": "retro",
+    "position": "EI",
+    "season": "2012/13",
+    "team": "Bayern Múnich",
+    "secondaryPositions": [
+      "ED",
+      "MI"
+    ]
+  },
+  {
+    "id": "robert-lewandowski-2019-20-bayern-munich",
+    "playerId": "robert-lewandowski",
+    "name": "Robert Lewandowski",
+    "displayName": "Robert Lewandowski (Bayern Múnich 2019/20)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2019/20",
+    "team": "Bayern Múnich",
+    "secondaryPositions": []
+  },
+  {
+    "id": "karim-benzema-2021-22-real-madrid",
+    "playerId": "karim-benzema",
+    "name": "Karim Benzema",
+    "displayName": "Karim Benzema (Real Madrid 2021/22)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2021/22",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "sergio-aguero-2011-12-manchester-city",
+    "playerId": "sergio-aguero",
+    "name": "Sergio Agüero",
+    "displayName": "Sergio Agüero (Manchester City 2011/12)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2011/12",
+    "team": "Manchester City",
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "wayne-rooney-2009-10-manchester-united",
+    "playerId": "wayne-rooney",
+    "name": "Wayne Rooney",
+    "displayName": "Wayne Rooney (Manchester United 2009/10)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2009/10",
+    "team": "Manchester United",
+    "secondaryPositions": [
+      "SD",
+      "MCO",
+      "MC"
+    ]
+  },
+  {
+    "id": "fernando-torres-2007-08-liverpool",
+    "playerId": "fernando-torres",
+    "name": "Fernando Torres",
+    "displayName": "Fernando Torres (Liverpool 2007/08)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2007/08",
+    "team": "Liverpool",
+    "secondaryPositions": []
+  },
+  {
+    "id": "david-villa-2010-espana",
+    "playerId": "david-villa",
+    "name": "David Villa",
+    "displayName": "David Villa (España 2010)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2010",
+    "team": "España",
+    "secondaryPositions": [
+      "EI",
+      "SD"
+    ]
+  },
+  {
+    "id": "didier-drogba-2009-10-chelsea",
+    "playerId": "didier-drogba",
+    "name": "Didier Drogba",
+    "displayName": "Didier Drogba (Chelsea 2009/10)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2009/10",
+    "team": "Chelsea",
+    "secondaryPositions": []
+  },
+  {
+    "id": "samuel-eto-o-2008-09-barcelona",
+    "playerId": "samuel-eto-o",
+    "name": "Samuel Eto'o",
+    "displayName": "Samuel Eto'o (Barcelona 2008/09)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2008/09",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "ED",
+      "EI"
+    ]
+  },
+  {
+    "id": "zlatan-ibrahimovic-2015-16-psg",
+    "playerId": "zlatan-ibrahimovic",
+    "name": "Zlatan Ibrahimović",
+    "displayName": "Zlatan Ibrahimović (PSG 2015/16)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2015/16",
+    "team": "PSG",
+    "secondaryPositions": []
+  },
+  {
+    "id": "radamel-falcao-2011-12-atletico-de-madrid",
+    "playerId": "radamel-falcao",
+    "name": "Radamel Falcao",
+    "displayName": "Radamel Falcao (Atlético de Madrid 2011/12)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2011/12",
+    "team": "Atlético de Madrid",
+    "secondaryPositions": []
+  },
+  {
+    "id": "antoine-griezmann-2015-16-atletico-de-madrid",
+    "playerId": "antoine-griezmann",
+    "name": "Antoine Griezmann",
+    "displayName": "Antoine Griezmann (Atlético de Madrid 2015/16)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2015/16",
+    "team": "Atlético de Madrid",
+    "secondaryPositions": [
+      "SD",
+      "MCO",
+      "ED"
+    ]
+  },
+  {
+    "id": "kylian-mbappe-2018-francia",
+    "playerId": "kylian-mbappe",
+    "name": "Kylian Mbappé",
+    "displayName": "Kylian Mbappé (Francia 2018)",
+    "type": "retro",
+    "position": "ED",
+    "season": "2018",
+    "team": "Francia",
+    "secondaryPositions": [
+      "EI",
+      "DC"
+    ]
+  },
+  {
+    "id": "kylian-mbappe-2022-francia",
+    "playerId": "kylian-mbappe",
+    "name": "Kylian Mbappé",
+    "displayName": "Kylian Mbappé (Francia 2022)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2022",
+    "team": "Francia",
+    "secondaryPositions": [
+      "EI",
+      "ED"
+    ]
+  },
+  {
+    "id": "erling-haaland-2022-23-manchester-city",
+    "playerId": "erling-haaland",
+    "name": "Erling Haaland",
+    "displayName": "Erling Haaland (Manchester City 2022/23)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2022/23",
+    "team": "Manchester City",
+    "secondaryPositions": []
+  },
+  {
+    "id": "jude-bellingham-2023-24-real-madrid",
+    "playerId": "jude-bellingham",
+    "name": "Jude Bellingham",
+    "displayName": "Jude Bellingham (Real Madrid 2023/24)",
+    "type": "retro",
+    "position": "MCO",
+    "season": "2023/24",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "MC",
+      "SD"
+    ]
+  },
+  {
+    "id": "vinicius-junior-2023-24-real-madrid",
+    "playerId": "vinicius-junior",
+    "name": "Vinícius Júnior",
+    "displayName": "Vinícius Júnior (Real Madrid 2023/24)",
+    "type": "retro",
+    "position": "EI",
+    "season": "2023/24",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "DC",
+      "ED"
+    ]
+  },
+  {
+    "id": "rodri-2022-23-manchester-city",
+    "playerId": "rodri",
+    "name": "Rodri",
+    "displayName": "Rodri (Manchester City 2022/23)",
+    "type": "retro",
+    "position": "MCD",
+    "season": "2022/23",
+    "team": "Manchester City",
+    "secondaryPositions": [
+      "MC",
+      "DFC"
+    ]
+  },
+  {
+    "id": "angel-di-maria-2013-14-real-madrid",
+    "playerId": "angel-di-maria",
+    "name": "Ángel Di María",
+    "displayName": "Ángel Di María (Real Madrid 2013/14)",
+    "type": "retro",
+    "position": "MC",
+    "season": "2013/14",
+    "team": "Real Madrid",
+    "secondaryPositions": [
+      "ED",
+      "EI",
+      "MI"
+    ]
+  },
+  {
+    "id": "david-beckham-1998-99-manchester-united",
+    "playerId": "david-beckham",
+    "name": "David Beckham",
+    "displayName": "David Beckham (Manchester United 1998/99)",
+    "type": "retro",
+    "position": "MD",
+    "season": "1998/99",
+    "team": "Manchester United",
+    "secondaryPositions": [
+      "MC",
+      "ED"
+    ]
+  },
+  {
+    "id": "luis-figo-1999-00-barcelona",
+    "playerId": "luis-figo",
+    "name": "Luís Figo",
+    "displayName": "Luís Figo (Barcelona 1999/00)",
+    "type": "retro",
+    "position": "ED",
+    "season": "1999/00",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "EI",
+      "MD"
+    ]
+  },
+  {
+    "id": "hugo-sanchez-1989-90-real-madrid",
+    "playerId": "hugo-sanchez",
+    "name": "Hugo Sánchez",
+    "displayName": "Hugo Sánchez (Real Madrid 1989/90)",
+    "type": "retro",
+    "position": "DC",
+    "season": "1989/90",
+    "team": "Real Madrid",
+    "secondaryPositions": []
+  },
+  {
+    "id": "adriano-2004-05-inter",
+    "playerId": "adriano",
+    "name": "Adriano",
+    "displayName": "Adriano (Inter 2004/05)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2004/05",
+    "team": "Inter",
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "diego-forlan-2010-uruguay",
+    "playerId": "diego-forlan",
+    "name": "Diego Forlán",
+    "displayName": "Diego Forlán (Uruguay 2010)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2010",
+    "team": "Uruguay",
+    "secondaryPositions": [
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "gabriel-batistuta-1998-99-fiorentina",
+    "playerId": "gabriel-batistuta",
+    "name": "Gabriel Batistuta",
+    "displayName": "Gabriel Batistuta (Fiorentina 1998/99)",
+    "type": "retro",
+    "position": "DC",
+    "season": "1998/99",
+    "team": "Fiorentina",
+    "secondaryPositions": []
+  },
+  {
+    "id": "marco-van-basten-1988-89-ac-milan",
+    "playerId": "marco-van-basten",
+    "name": "Marco van Basten",
+    "displayName": "Marco van Basten (AC Milan 1988/89)",
+    "type": "retro",
+    "position": "DC",
+    "season": "1988/89",
+    "team": "AC Milan",
+    "secondaryPositions": []
+  },
+  {
+    "id": "romario-1993-94-barcelona",
+    "playerId": "romario",
+    "name": "Romário",
+    "displayName": "Romário (Barcelona 1993/94)",
+    "type": "retro",
+    "position": "DC",
+    "season": "1993/94",
+    "team": "Barcelona",
+    "secondaryPositions": [
+      "SD"
+    ]
+  },
+  {
+    "id": "roberto-baggio-1993-94-juventus",
+    "playerId": "roberto-baggio",
+    "name": "Roberto Baggio",
+    "displayName": "Roberto Baggio (Juventus 1993/94)",
+    "type": "retro",
+    "position": "MCO",
+    "season": "1993/94",
+    "team": "Juventus",
+    "secondaryPositions": [
+      "SD",
+      "DC"
+    ]
+  },
+  {
+    "id": "francesco-totti-2006-07-roma",
+    "playerId": "francesco-totti",
+    "name": "Francesco Totti",
+    "displayName": "Francesco Totti (Roma 2006/07)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2006/07",
+    "team": "Roma",
+    "secondaryPositions": [
+      "SD",
+      "MCO"
+    ]
+  },
+  {
+    "id": "alessandro-nesta-2002-03-ac-milan",
+    "playerId": "alessandro-nesta",
+    "name": "Alessandro Nesta",
+    "displayName": "Alessandro Nesta (AC Milan 2002/03)",
+    "type": "retro",
+    "position": "DFC",
+    "season": "2002/03",
+    "team": "AC Milan",
+    "secondaryPositions": []
+  },
+  {
+    "id": "rio-ferdinand-2007-08-manchester-united",
+    "playerId": "rio-ferdinand",
+    "name": "Rio Ferdinand",
+    "displayName": "Rio Ferdinand (Manchester United 2007/08)",
+    "type": "retro",
+    "position": "DFC",
+    "season": "2007/08",
+    "team": "Manchester United",
+    "secondaryPositions": [
+      "MCD"
+    ]
+  },
+  {
+    "id": "nemanja-vidic-2008-09-manchester-united",
+    "playerId": "nemanja-vidic",
+    "name": "Nemanja Vidić",
+    "displayName": "Nemanja Vidić (Manchester United 2008/09)",
+    "type": "retro",
+    "position": "DFC",
+    "season": "2008/09",
+    "team": "Manchester United",
+    "secondaryPositions": []
+  },
+  {
+    "id": "john-terry-2004-05-chelsea",
+    "playerId": "john-terry",
+    "name": "John Terry",
+    "displayName": "John Terry (Chelsea 2004/05)",
+    "type": "retro",
+    "position": "DFC",
+    "season": "2004/05",
+    "team": "Chelsea",
+    "secondaryPositions": []
+  },
+  {
+    "id": "javier-zanetti-2009-10-inter",
+    "playerId": "javier-zanetti",
+    "name": "Javier Zanetti",
+    "displayName": "Javier Zanetti (Inter 2009/10)",
+    "type": "retro",
+    "position": "LD",
+    "season": "2009/10",
+    "team": "Inter",
+    "secondaryPositions": [
+      "LI",
+      "MC",
+      "MCD"
+    ]
+  },
+  {
+    "id": "wesley-sneijder-2009-10-inter",
+    "playerId": "wesley-sneijder",
+    "name": "Wesley Sneijder",
+    "displayName": "Wesley Sneijder (Inter 2009/10)",
+    "type": "retro",
+    "position": "MCO",
+    "season": "2009/10",
+    "team": "Inter",
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "diego-milito-2009-10-inter",
+    "playerId": "diego-milito",
+    "name": "Diego Milito",
+    "displayName": "Diego Milito (Inter 2009/10)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2009/10",
+    "team": "Inter",
+    "secondaryPositions": []
+  },
+  {
+    "id": "mario-balotelli-2012-italia",
+    "playerId": "mario-balotelli",
+    "name": "Mario Balotelli",
+    "displayName": "Mario Balotelli (Italia 2012)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2012",
+    "team": "Italia",
+    "secondaryPositions": []
+  },
+  {
+    "id": "alexis-sanchez-2016-17-arsenal",
+    "playerId": "alexis-sanchez",
+    "name": "Alexis Sánchez",
+    "displayName": "Alexis Sánchez (Arsenal 2016/17)",
+    "type": "retro",
+    "position": "EI",
+    "season": "2016/17",
+    "team": "Arsenal",
+    "secondaryPositions": [
+      "DC",
+      "ED",
+      "SD"
+    ]
+  },
+  {
+    "id": "pierre-emerick-aubameyang-2016-17-borussia-dortmund",
+    "playerId": "pierre-emerick-aubameyang",
+    "name": "Pierre-Emerick Aubameyang",
+    "displayName": "Pierre-Emerick Aubameyang (Borussia Dortmund 2016/17)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2016/17",
+    "team": "Borussia Dortmund",
+    "secondaryPositions": [
+      "EI",
+      "ED"
+    ]
+  },
+  {
+    "id": "jamie-vardy-2015-16-leicester-city",
+    "playerId": "jamie-vardy",
+    "name": "Jamie Vardy",
+    "displayName": "Jamie Vardy (Leicester City 2015/16)",
+    "type": "retro",
+    "position": "DC",
+    "season": "2015/16",
+    "team": "Leicester City",
+    "secondaryPositions": [
+      "EI"
+    ]
+  },
+  {
+    "id": "riyad-mahrez-2015-16-leicester-city",
+    "playerId": "riyad-mahrez",
+    "name": "Riyad Mahrez",
+    "displayName": "Riyad Mahrez (Leicester City 2015/16)",
+    "type": "retro",
+    "position": "ED",
+    "season": "2015/16",
+    "team": "Leicester City",
+    "secondaryPositions": [
+      "MD"
+    ]
+  },
+  {
+    "id": "n-golo-kante-2015-16-leicester-city",
+    "playerId": "n-golo-kante",
+    "name": "N'Golo Kanté",
+    "displayName": "N'Golo Kanté (Leicester City 2015/16)",
+    "type": "retro",
+    "position": "MCD",
+    "season": "2015/16",
+    "team": "Leicester City",
+    "secondaryPositions": [
+      "MC"
+    ]
+  },
+  {
+    "id": "paul-pogba-2015-16-juventus",
+    "playerId": "paul-pogba",
+    "name": "Paul Pogba",
+    "displayName": "Paul Pogba (Juventus 2015/16)",
+    "type": "retro",
+    "position": "MC",
+    "season": "2015/16",
+    "team": "Juventus",
+    "secondaryPositions": [
+      "MCO",
+      "MCD"
+    ]
+  }
+]

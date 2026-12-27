@@ -1,0 +1,79 @@
+[
+  {
+    "positions": ["POR"],
+    "players": [
+      "Courtois", "Ederson", "Iker Casillas", "Gianluigi Buffon", "Petr Čech", "Oliver Kahn", "Lev Yashin",
+      "Edwin van der Sar", "Dino Zoff", "Peter Schmeichel", "Fabien Barthez", "Claudio Taffarel", "Jorge Campos",
+      "José Luis Chilavert", "Víctor Valdés", "Júlio César", "Gordon Banks", "Manuel Neuer", "David de Gea", "Keylor Navas"
+    ]
+  },
+  {
+    "positions": ["LD"],
+    "players": ["Achraf Hakimi", "Cafu", "Dani Alves", "Carlos Alberto", "Gary Neville", "Willy Sagnol", "Dani Carvajal"]
+  },
+  { "positions": ["LD", "MCD"], "players": ["Javier Zanetti"] },
+  { "positions": ["LD", "LI", "MCD"], "players": ["Philipp Lahm"] },
+  { "positions": ["LD", "DFC"], "players": ["Lilian Thuram"] },
+  {
+    "positions": ["LI"],
+    "players": ["Roberto Carlos", "Marcelo", "Ashley Cole", "Patrice Evra", "Bixente Lizarazu", "Giacinto Facchetti"]
+  },
+  { "positions": ["LI", "DFC"], "players": ["Paolo Maldini"] },
+  {
+    "positions": ["DFC"],
+    "players": [
+      "Virgil van Dijk", "Franz Beckenbauer", "Franco Baresi", "Alessandro Nesta", "Fabio Cannavaro", "Gerard Piqué",
+      "Rio Ferdinand", "Nemanja Vidić", "John Terry", "Jaap Stam", "Ronald Koeman", "Daniel Passarella", "Bobby Moore",
+      "Lucio", "Walter Samuel", "Diego Godín", "Pepe", "Vincent Kompany", "Jürgen Kohler", "Ricardo Carvalho",
+      "Iván Córdoba", "Marquinhos", "Mats Hummels"
+    ]
+  },
+  { "positions": ["DFC", "LD"], "players": ["Carles Puyol", "Sergio Ramos"] },
+  { "positions": ["DFC", "MCD"], "players": ["Marcel Desailly", "Fernando Hierro"] },
+  { "positions": ["MCD"], "players": ["Claude Makélélé", "Sergio Busquets", "Gilberto Silva", "Casemiro"] },
+  {
+    "positions": ["MCD", "MC"],
+    "players": ["Patrick Vieira", "Xabi Alonso", "Fernando Redondo", "Gennaro Gattuso", "Roy Keane", "Edgar Davids", "Michael Essien", "Andrea Pirlo", "N'Golo Kanté"]
+  },
+  { "positions": ["MC"], "players": ["Luka Modrić", "Xavi Hernández", "Didi"] },
+  { "positions": ["MC", "MCD"], "players": ["Toni Kroos", "Bastian Schweinsteiger"] },
+  { "positions": ["MC", "MCD", "DFC"], "players": ["Lothar Matthäus"] },
+  { "positions": ["MC", "MCO"], "players": ["Paul Scholes", "Steven Gerrard", "Frank Lampard", "Clarence Seedorf", "Michael Ballack", "Deco", "Cesc Fàbregas", "Sócrates", "Paul Pogba"] },
+  { "positions": ["MC", "EI"], "players": ["Andrés Iniesta"] },
+  {
+    "positions": ["MCO"],
+    "players": ["Zinedine Zidane", "Michel Platini", "Kaká", "Juan Román Riquelme", "Rui Costa", "Gheorghe Hagi", "Zico", "Wesley Sneijder"]
+  },
+  { "positions": ["MCO", "MC"], "players": ["Guti", "Bobby Charlton", "Kevin De Bruyne"] },
+  { "positions": ["MCO", "SD"], "players": ["Diego Maradona", "Roberto Baggio", "Michael Laudrup"] },
+  { "positions": ["MCO", "EI"], "players": ["Pavel Nedvěd", "David Silva", "Rivaldo", "Marco Reus"] },
+  { "positions": ["MCO", "DC"], "players": ["Johan Cruyff"] },
+  { "positions": ["MCO", "SD", "DC"], "players": ["Francesco Totti"] },
+  { "positions": ["MCO", "SD", "ED"], "players": ["Thomas Müller"] },
+  { "positions": ["SD", "MCO"], "players": ["Dennis Bergkamp"] },
+  { "positions": ["EI"], "players": ["Ryan Giggs", "Franck Ribéry", "Eden Hazard", "Paco Gento", "Robert Pirès", "Marc Overmars", "David Ginola"] },
+  { "positions": ["EI", "MCO"], "players": ["Ronaldinho", "Neymar"] },
+  { "positions": ["EI", "DC"], "players": ["Kylian Mbappé", "Hristo Stoichkov"] },
+  { "positions": ["EI", "DC", "ED"], "players": ["Cristiano Ronaldo"] },
+  { "positions": ["ED"], "players": ["Mohamed Salah", "Arjen Robben", "David Beckham", "Garrincha", "Jairzinho", "Riyad Mahrez"] },
+  { "positions": ["ED", "EI"], "players": ["Luís Figo", "George Best", "Gareth Bale", "Freddie Ljungberg"] },
+  { "positions": ["ED", "EI", "MC"], "players": ["Ángel Di María"] },
+  { "positions": ["ED", "DC", "MCO"], "players": ["Lionel Messi"] },
+  {
+    "positions": ["DC"],
+    "players": [
+      "Harry Kane", "Ronaldo Nazário", "Romário", "Marco van Basten", "Gerd Müller", "Eusébio", "Gabriel Batistuta",
+      "Andriy Shevchenko", "Didier Drogba", "Sergio Agüero", "Fernando Torres", "Ruud van Nistelrooy", "Miroslav Klose",
+      "Filippo Inzaghi", "Alan Shearer", "Hugo Sánchez", "Zlatan Ibrahimović", "Robin van Persie", "Michael Owen",
+      "Gary Lineker", "Jürgen Klinsmann", "Ian Rush", "Adriano", "Hernán Crespo", "Mario Gómez", "Davor Šuker",
+      "George Weah", "Jean-Pierre Papin", "Paolo Rossi", "Just Fontaine", "Luis Suárez", "Robert Lewandowski",
+      "Karim Benzema", "Diego Milito", "Jamie Vardy"
+    ]
+  },
+  { "positions": ["DC", "EI"], "players": ["Thierry Henry", "David Villa", "Pierre-Emerick Aubameyang"] },
+  { "positions": ["DC", "ED"], "players": ["Samuel Eto'o"] },
+  { "positions": ["DC", "SD"], "players": ["Ferenc Puskás", "Wayne Rooney", "Raúl González", "Kenny Dalglish", "Emilio Butragueño", "Javier Saviola", "Diego Forlán", "Carlos Tévez"] },
+  { "positions": ["DC", "MCO"], "players": ["Alfredo Di Stéfano"] },
+  { "positions": ["SD", "DC"], "players": ["Pelé"] },
+  { "positions": ["SD", "DC", "MCO"], "players": ["Antoine Griezmann"] }
+]

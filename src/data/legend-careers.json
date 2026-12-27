@@ -1,0 +1,24 @@
+{
+  "reviewedOn": "2026-12-20",
+  "active": [
+    "Achraf Hakimi", "Ángel Di María", "Antoine Griezmann", "Cássio", "Cristiano Ronaldo",
+    "Dani Carvajal", "Ederson", "Giovanni Di Lorenzo", "Harry Kane", "Hulk", "Jan Oblak",
+    "João Moutinho", "Kevin De Bruyne", "Keylor Navas", "Koke", "Kyle Walker", "Kylian Mbappé",
+    "Lionel Messi", "Lorenzo Insigne", "Luis Suárez", "Luka Modrić", "Manuel Neuer", "Marco Reus",
+    "Marco Verratti", "Marquinhos", "Mohamed Salah", "N'Golo Kanté", "Neymar", "Pierre-Emerick Aubameyang",
+    "Riyad Mahrez", "Robert Lewandowski", "Son Heung-min", "Thiago Silva", "Thomas Müller", "Virgil van Dijk"
+  ],
+  "unconfirmed": [
+    "Edinson Cavani", "Faouzi Ghoulam", "Radamel Falcao", "Raheem Sterling", "Sergio Ramos"
+  ],
+  "aliases": {
+    "CR7": "Cristiano Ronaldo",
+    "Cristiano": "Cristiano Ronaldo",
+    "Leo Messi": "Lionel Messi",
+    "Messi": "Lionel Messi",
+    "Neymar Jr": "Neymar",
+    "Falcao": "Radamel Falcao",
+    "Son Heung Min": "Son Heung-min",
+    "Cavani": "Edinson Cavani"
+  }
+}
